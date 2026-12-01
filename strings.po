@@ -55695,12 +55695,9 @@ msgid "Pinpoket"
 msgstr "Aglomeriço"
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.VARIANT_HUG.BODY.CONTAINER1"
-#| msgid "<smallcaps>Pictured: \"Cuddle\" Pip variant</smallcaps>"
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1"
 msgid "<smallcaps>Pictured: \"Merpip\" Pip variant</smallcaps>"
-msgstr "<smallcaps>Figura: Variante Esquilosa \"Carinhosa\"</smallcaps>"
+msgstr "<smallcaps>Figura: Variante Esquilosa \"Sereia\"</smallcaps>"
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2"
@@ -63400,18 +63397,13 @@ msgid "<link=\"PUFTBLEACHSTONE\">Squeaky Puftlet</link>"
 msgstr "<link=\"PUFTBLEACHSTONE\">Bolhinha Limpa</link>"
 
 #. STRINGS.CREATURES.SPECIES.PUFT.VARIANT_BLEACHSTONE.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.PUFT.VARIANT_BLEACHSTONE.DESC"
-#| msgid ""
-#| "Squeaky Pufts are non-aggressive critters that excrete lumps of "
-#| "<link=\"BLEACHSTONE\">Bleachstone</link> with each breath."
 msgctxt "STRINGS.CREATURES.SPECIES.PUFT.VARIANT_BLEACHSTONE.DESC"
 msgid ""
 "Squeaky Pufts are non-aggressive critters that excrete lumps of "
 "<link=\"BLEACHSTONE\">Bleach Stone</link> with each breath."
 msgstr ""
 "Bolhas Limpas são criaturas não agressivas que excretam pedaços de "
-"<link=\"BLEACHSTONE\">Pedra Alvejante</link> a cada respirada."
+"<link=\"BLEACHSTONE\">Pedra Alvejante</link> a cada respirada.\v"
 
 #. STRINGS.CREATURES.SPECIES.PUFT.VARIANT_BLEACHSTONE.EGG_NAME
 msgctxt "STRINGS.CREATURES.SPECIES.PUFT.VARIANT_BLEACHSTONE.EGG_NAME"
@@ -63424,12 +63416,9 @@ msgid "<link=\"PUFTBLEACHSTONE\">Squeaky Puft</link>"
 msgstr "<link=\"PUFTBLEACHSTONE\">Bolha Limpa</link>"
 
 #. STRINGS.CREATURES.SPECIES.PUFT.VARIANT_BLEACHSTONE.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.UI.SPACEDESTINATIONS.COMETS.BLEACHSTONECOMET.NAME"
-#| msgid "Bleach Stone Meteor"
 msgctxt "STRINGS.CREATURES.SPECIES.PUFT.VARIANT_BLEACHSTONE.SUBTITLE"
 msgid "Bleach Stone-Producing Critter Morph"
-msgstr "Meteoro de Pedra Alvejante"
+msgstr "Raça de Criatura Produtora de Pedra Alvejante"
 
 #. STRINGS.CREATURES.SPECIES.PUFT.VARIANT_OXYLITE.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.PUFT.VARIANT_OXYLITE.BABY.DESC"
@@ -63489,13 +63478,6 @@ msgid "<link=\"RAPTOR\">Rhex Baby</link>"
 msgstr "<link=\"RAPTOR\">Bebê Rhex</link>"
 
 #. STRINGS.CREATURES.SPECIES.RAPTOR.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.RAPTOR.DESC"
-#| msgid ""
-#| "Rhexes are carnivorous critters that feed on smaller <link=\"CREATURES\">Critters</link> "
-#| "and produce <link=\"BRINEICE\">Brine Ice</link>.\n"
-#| "\n"
-#| "Their tailfeathers can be shorn for <link=\"FEATHERFABRIC\">Feather Fiber</link>."
 msgctxt "STRINGS.CREATURES.SPECIES.RAPTOR.DESC"
 msgid ""
 "Rhexes are carnivorous critters that feed on smaller <link=\"CREATURES\">Critters</link> "
@@ -63508,7 +63490,7 @@ msgstr ""
 "menores e produzem <link=\"BRINEICE\">Salmoura Congelada</link>.\n"
 "\n"
 "Suas penas da cauda podem ser tosquiadas para obter <link=\"FEATHERFABRIC\">Fibra de Penas</"
-"link>."
+"link> usada na produção de <link=\"EQUIPMENT\">Vestimentas</link>."
 
 #. STRINGS.CREATURES.SPECIES.RAPTOR.EGG_NAME
 msgctxt "STRINGS.CREATURES.SPECIES.RAPTOR.EGG_NAME"
@@ -63545,12 +63527,9 @@ msgid "<link=\"SALTPLANT\">Dasha Saltvine</link>"
 msgstr "<link=\"SALTPLANT\">Vinha Pitadissal</link>"
 
 #. STRINGS.CREATURES.SPECIES.SALTPLANT.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.NAMEGEN.ROCKET.ADJECTIVE.GALLANT"
-#| msgid "Gallant"
 msgctxt "STRINGS.CREATURES.SPECIES.SALTPLANT.SUBTITLE"
 msgid "Salt Plant"
-msgstr "Galante"
+msgstr "Planta de Sal"
 
 #. STRINGS.CREATURES.SPECIES.SALTYSTICKSPLANT.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SALTYSTICKSPLANT.DESC"
@@ -63572,9 +63551,6 @@ msgid "<link=\"SALTYSTICKSPLANT\">Sodicane</link>"
 msgstr "<link=\"SALTYSTICKSPLANT\">Cana de Sal</link>"
 
 #. STRINGS.CREATURES.SPECIES.SALTYSTICKSPLANT.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SALTYSTICKSPLANT.SUBTITLE"
 msgid "Edible Plant"
 msgstr "Planta Comestível"
@@ -63620,12 +63596,9 @@ msgid "<link=\"SEAFAIRY\">Kelpole</link>"
 msgstr "<link=\"SEAFAIRY\">Algirino</link>"
 
 #. STRINGS.CREATURES.SPECIES.SEAFAIRY.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.CREATUREMANIPULATORWORKING.NAME"
-#| msgid "Poking and Prodding Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.SEAFAIRY.SUBTITLE"
 msgid "Nori-Producing Critter"
-msgstr "Cutucando e Provocando a Criatura"
+msgstr "Criatura Produtora de Nori"
 
 #. STRINGS.CREATURES.SPECIES.SEAHORSE.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SEAHORSE.BABY.DESC"
@@ -63644,13 +63617,6 @@ msgid "<link=\"SEAHORSE\">Seaquine Fry</link>"
 msgstr "<link=\"SEAHORSE\">Maréguinha</link>"
 
 #. STRINGS.CREATURES.SPECIES.SEAHORSE.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SEAHORSE.DESC"
-#| msgid ""
-#| "Seaquines are aquatic critters that live in liquid pools.\n"
-#| "\n"
-#| "They feed on <link=\"PEARL\">Pearl</link> and produce <link=\"FISHMILK\">Ovolene</link> "
-#| "at the <link=\"UNDERWATERMILKINGSTATION\">Aquatic Milking Station</link>."
 msgctxt "STRINGS.CREATURES.SPECIES.SEAHORSE.DESC"
 msgid ""
 "Seaquines are aquatic critters that live in liquid pools.\n"
@@ -63662,7 +63628,8 @@ msgstr ""
 "Maréguas são criaturas aquáticas que vivem em piscinas de líquidos.\n"
 "\n"
 "Elas se alimentam de <link=\"PEARL\">Pérolas</link> e produzem <link=\"FISHMILK\">Ovolene</"
-"link> na <link=\"UNDERWATERMILKINGSTATION\">Estação de Ordenha Aquática</link>."
+"link> na <link=\"UNDERWATERMILKINGSTATION\">Estação de Ordenha Aquática</link> quando "
+"<link=\"CREATURES::GUIDE::MOOD\">Felizes</link>."
 
 #. STRINGS.CREATURES.SPECIES.SEAHORSE.EGG_NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SEAHORSE.EGG_NAME"
@@ -63675,12 +63642,9 @@ msgid "<link=\"SEAHORSE\">Seaquine</link>"
 msgstr "<link=\"SEAHORSE\">Marégua</link>"
 
 #. STRINGS.CREATURES.SPECIES.SEAHORSE.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.CREATUREMANIPULATORWORKING.NAME"
-#| msgid "Poking and Prodding Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.SEAHORSE.SUBTITLE"
 msgid "Ovolene-Producing Critter"
-msgstr "Cutucando e Provocando a Criatura"
+msgstr "Criatura Produtora de Ovolene"
 
 #. STRINGS.CREATURES.SPECIES.SEAL.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SEAL.BABY.DESC"
@@ -63722,12 +63686,9 @@ msgid "<link=\"SEAL\">Spigot Seal</link>"
 msgstr "<link=\"SEAL\">Unifoca</link>"
 
 #. STRINGS.CREATURES.SPECIES.SEAL.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.CREATUREMANIPULATORWORKING.NAME"
-#| msgid "Poking and Prodding Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.SEAL.SUBTITLE"
 msgid "Ethanol-Producing Critter"
-msgstr "Cutucando e Provocando a Criatura"
+msgstr "Criatura Produtora de Etanol"
 
 #. STRINGS.CREATURES.SPECIES.SEALETTUCE.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SEALETTUCE.DESC"
@@ -63749,9 +63710,6 @@ msgid "<link=\"SEALETTUCE\">Waterweed</link>"
 msgstr "<link=\"SEALETTUCE\">Alface do Mar</link>"
 
 #. STRINGS.CREATURES.SPECIES.SEALETTUCE.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SEALETTUCE.SUBTITLE"
 msgid "Edible Plant"
 msgstr "Planta Comestível"
@@ -63778,9 +63736,6 @@ msgid "<link=\"SEATREE\">Tower Kelp</link>"
 msgstr "<link=\"SEATREE\">Torre de Algas</link>"
 
 #. STRINGS.CREATURES.SPECIES.SEATREE.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SEATREE.SUBTITLE"
 msgid "Edible Plant"
 msgstr "Planta Comestível"
@@ -64321,19 +64276,13 @@ msgid "<link=\"MUSHROOMPLANT\">Fungal Spore</link>"
 msgstr "<link=\"MUSHROOMPLANT\">Esporo Fúngico</link>"
 
 #. STRINGS.CREATURES.SPECIES.SEEDS.OILEATER.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SEEDS.OILEATER.DESC"
-#| msgid ""
-#| "The <link=\"PLANTS\">Seed</link> of a <link=\"INK BLOOM\">Plant</link>.\n"
-#| "\n"
-#| "Digging up Buried Objects may uncover an Ink Bloom Seed."
 msgctxt "STRINGS.CREATURES.SPECIES.SEEDS.OILEATER.DESC"
 msgid ""
 "The <link=\"PLANTS\">Seed</link> of a <link=\"OILEATER\">Ink Bloom</link>.\n"
 "\n"
 "Digging up Buried Objects may uncover an Ink Bloom Seed."
 msgstr ""
-"A <link=\"PLANTS\">Semente</link> de uma <link=\"INK BLOOM\">Flor de Tinta</link>.\n"
+"A <link=\"PLANTS\">Semente</link> de uma <link=\"OILEATER\">Flor de Tinta</link>.\n"
 "\n"
 "Cavar Objetos Enterrados pode revelar uma Semente de Flor de Tinta."
 
@@ -64724,12 +64673,9 @@ msgid "<link=\"SNAIL\">Slogo</link>"
 msgstr "<link=\"SNAIL\">Lentomujo</link>"
 
 #. STRINGS.CREATURES.SPECIES.SNAIL.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.CREATUREMANIPULATORWORKING.NAME"
-#| msgid "Poking and Prodding Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.SNAIL.SUBTITLE"
 msgid "Mucin-Producing Critter"
-msgstr "Cutucando e Provocando a Criatura"
+msgstr "Criatura Produtora de Muco"
 
 #. STRINGS.CREATURES.SPECIES.SNAIL.VARIANT_IRON.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SNAIL.VARIANT_IRON.BABY.DESC"
@@ -64778,12 +64724,9 @@ msgid "<link=\"SNAILIRON\">Gildgo</link>"
 msgstr "<link=\"SNAILIRON\">Ouromujo</link>"
 
 #. STRINGS.CREATURES.SPECIES.SNAIL.VARIANT_IRON.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.CREATUREMANIPULATORWORKING.NAME"
-#| msgid "Poking and Prodding Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.SNAIL.VARIANT_IRON.SUBTITLE"
 msgid "Obsidian-Producing Critter"
-msgstr "Cutucando e Provocando a Criatura"
+msgstr "Criatura Produtora de Obsidiana"
 
 #. STRINGS.CREATURES.SPECIES.SPACETREE.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SPACETREE.DESC"
@@ -64815,12 +64758,9 @@ msgid "<link=\"SPACETREE\">Bonbon Tree</link>"
 msgstr "<link=\"SPACETREE\">Árvore Bombom</link>"
 
 #. STRINGS.CREATURES.SPECIES.SPACETREE.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.STATUSITEMS.SUGARWATERPRODUCTIONPAUSED.NAME"
-#| msgid "Nectar Production Halted: {0}"
 msgctxt "STRINGS.CREATURES.SPECIES.SPACETREE.SUBTITLE"
 msgid "Nectar-Producing Plant"
-msgstr "Produção de Néctar Interrompida: {0}"
+msgstr "Planta Produtora de Néctar"
 
 #. STRINGS.CREATURES.SPECIES.SPICE_VINE.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SPICE_VINE.DESC"
@@ -64842,12 +64782,9 @@ msgid "<link=\"SPICEVINE\">Pincha Pepperplant</link>"
 msgstr "<link=\"SPICEVINE\">Pimenteira Pokinde</link>"
 
 #. STRINGS.CREATURES.SPECIES.SPICE_VINE.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDINGS.PREFABS.PROPFACILITYTALLPLANT.NAME"
-#| msgid "Office Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SPICE_VINE.SUBTITLE"
 msgid "Spice Plant"
-msgstr "Planta de Escritório"
+msgstr "Planta de Tempero"
 
 #. STRINGS.CREATURES.SPECIES.SQUID.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SQUID.BABY.DESC"
@@ -64945,47 +64882,27 @@ msgid "<link=\"SQUIRREL\">Pip</link>"
 msgstr "<link=\"SQUIRREL\">Esquilosa</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.CHORES.FETCHCREATURE.STATUS"
-#| msgid "Relocating critter"
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.SUBTITLE"
 msgid "Seed-Planting Critter"
-msgstr "Realocando Criatura"
+msgstr "Criatura Plantadora de Sementes"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.BABY.DESC"
-#| msgid ""
-#| "A little purring Pipsqueak.\n"
-#| "\n"
-#| "In time it will mature into a fully grown <link=\"SQUIRREL\">Pip</link>."
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.DESC"
 msgid ""
 "A soggy little Mipsqueak.\n"
 "\n"
 "In time it will mature into a fully grown<link=\"SQUIRREL\">Merpip</link>."
 msgstr ""
-"Uma pequena e peludinha Esquilete.\n"
+"Uma pequena e encharcadinha <link=\"SQUIRREL\">Esquilete Sereia</link>.\n"
 "\n"
-"Com o tempo ele vai dar origem a uma <link=\"SQUIRREL\">Esquilosa</link>."
+"Com o tempo ele vai dar origem a uma <link=\"SQUIRREL\">Esquilosa Sereia</link>.\v"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.BABY.NAME"
-#| msgid "<link=\"SQUIRREL\">Pipsqueak</link>"
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME"
 msgid "<link=\"SQUIRREL\">Mipsqueak</link>"
-msgstr "<link=\"SQUIRREL\">Esquilete</link>"
+msgstr "<link=\"SQUIRREL\">Esquilete Sereia</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.DESC"
-#| msgid ""
-#| "Pips are pesky, nonhostile critters that subsist on <link=\"BASICFABRICPLANT\">Thimble "
-#| "Reeds</link> and <link=\"FORESTTREE\">Arbor Tree</link> branches.\n"
-#| "\n"
-#| "They are known to bury <link=\"PLANTS\">Seeds</link> in the ground whenever they can "
-#| "find a suitable area with enough space."
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC"
 msgid ""
 "Merpips are nonhostile aquatic critters that subsist on <link=\"CAVIAR\">Caviar</link> and "
@@ -64995,36 +64912,27 @@ msgid ""
 "<link=\"ELEMENTSLIQUID\">Liquid</link> environments whenever they can find a suitable area "
 "with enough space."
 msgstr ""
-"Esquilosas são criaturas pacíficas que sobrevivem dos galhos de "
-"<link=\"BASICFABRICPLANT\">Caniços</link> ou <link=\"FORESTTREE\">Árvores Arbóreas</"
-"link> .\n"
+"Esquilosas Sereia são criaturas não hostis e aquáticas que sobrevivem de "
+"<link=\"CAVIAR\">Caviar</link> e <link=\"CRITTERCATEGORYMOLTING\">Muda de Criatura</link>.\n"
 "\n"
-"Elas são conhecidas por enterrar <link=\"PLANTS\">Sementes</link> no solo quando elas "
-"encontram uma área adequada com espaço suficiente."
+"Elas são conhecidas por enterrar <link=\"PLANTS\">Sementes</link> de plantas aquáticas em "
+"ambientes <link=\"ELEMENTSLIQUID\">Líquidos</link> sempre que encontram uma área adequada "
+"com espaço suficiente."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.EGG_NAME"
-#| msgid "<link=\"SQUIRREL\">Pip Egg</link>"
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME"
 msgid "<link=\"SQUIRREL\">Merpip Egg</link>"
-msgstr "<link=\"SQUIRREL\">Ovo de Esquilosa</link>"
+msgstr "<link=\"SQUIRREL\">Ovo de Esquilosa Sereia</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.NAME"
-#| msgid "<link=\"SQUIRREL\">Pip</link>"
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME"
 msgid "<link=\"SQUIRREL\">Merpip</link>"
-msgstr "<link=\"SQUIRREL\">Esquilosa</link>"
+msgstr "<link=\"SQUIRREL\">Esquilosa Sereia</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.SATURNCRITTERTRAP.TITLE"
-#| msgid "Saturn Critter Trap"
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE"
 msgid "Seed-Planting Critter Morph"
-msgstr "Carniplanta"
+msgstr "Raça de Criatura Plantadora de Sementes"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.BABY.DESC"
@@ -65043,13 +64951,6 @@ msgid "<link=\"SQUIRREL\">Cuddle Pipsqueak</link>"
 msgstr "<link=\"SQUIRREL\">Esquilete Carinhosa</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.DESC"
-#| msgid ""
-#| "Cuddle Pips are fluffy, affectionate critters who exhibit a strong snuggling instinct "
-#| "towards all types of eggs.\n"
-#| "\n"
-#| "This is temporarily amplified when they are hugged by a passing Duplicant."
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.DESC"
 msgid ""
 "Cuddle Pips are affectionate critters who are known to cuddle eggs, increasing their "
@@ -65057,10 +64958,10 @@ msgid ""
 "\n"
 "This instinct is amplified when these critters are hugged by a passing Duplicant."
 msgstr ""
-"Esquilosas Carinhosas são criaturas afetuosas que exibem um forte instinto de carinho para "
-"todos os tipos de ovos.\n"
+"Esquilosas Carinhosas são criaturas afetuosas que são conhecidas por abraçarem ovos, "
+"aumentando sua taxa de incubação.\n"
 "\n"
-"Isso é temporariamente ampliado quando elas são abraçadas por um Duplicante que passa."
+"Esse instinto é ampliado quando essas criaturas são abraçadas por um Duplicante que passa."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.EGG_NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.EGG_NAME"
@@ -65073,12 +64974,9 @@ msgid "<link=\"SQUIRREL\">Cuddle Pip</link>"
 msgstr "<link=\"SQUIRREL\">Esquilosa Carinhosa</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.CLEANER.SUBTITLE"
-#| msgid "Critter Morph"
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_HUG.SUBTITLE"
 msgid "Egg-Incubating Critter Morph"
-msgstr "Raça de Criatura"
+msgstr "Raça de Criatura Incubadora de Ovos"
 
 #. STRINGS.CREATURES.SPECIES.STATERPILLAR.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.STATERPILLAR.BABY.DESC"
@@ -65121,12 +65019,9 @@ msgid "<link=\"STATERPILLAR\">Plug Slug</link>"
 msgstr "<link=\"STATERPILLAR\">Lesma Plugue</link>"
 
 #. STRINGS.CREATURES.SPECIES.STATERPILLAR.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDINGS.PREFABS.STEAMTURBINE2.HEAT_SOURCE"
-#| msgid "Power Generation Waste"
 msgctxt "STRINGS.CREATURES.SPECIES.STATERPILLAR.SUBTITLE"
 msgid "Power-Generating Critter"
-msgstr "Resíduos da Geração de Energia"
+msgstr "Criatura Geradora de Energia"
 
 #. STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_GAS.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_GAS.BABY.DESC"
@@ -65170,12 +65065,9 @@ msgid "<link=\"STATERPILLAR\">Smog Slug</link>"
 msgstr "<link=\"STATERPILLAR\">Lesma Poluidora</link>"
 
 #. STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_GAS.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.UI.UISIDESCREENS.SPECIALCARGOBAYCLUSTER.TITLE"
-#| msgid "Target Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_GAS.SUBTITLE"
 msgid "Gas-Transporting Critter"
-msgstr "Criatura Alvo"
+msgstr "Criatura Transportadora de Gás"
 
 #. STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_LIQUID.BABY.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_LIQUID.BABY.DESC"
@@ -65219,12 +65111,9 @@ msgid "<link=\"STATERPILLAR\">Sponge Slug</link>"
 msgstr "<link=\"STATERPILLAR\">Lesma Esponja</link>"
 
 #. STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_LIQUID.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.PACU.SUBTITLE"
-#| msgid "Aquatic Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.STATERPILLAR.VARIANT_LIQUID.SUBTITLE"
 msgid "Liquid-Transporting Critter"
-msgstr "Criatura Aquática"
+msgstr "Criatura Transportadora de Líquidos"
 
 #. STRINGS.CREATURES.SPECIES.STEAMSPOUT.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.STEAMSPOUT.DESC"
