@@ -65142,14 +65142,6 @@ msgid "<link=\"STEGO\">Lumblet</link>"
 msgstr "<link=\"STEGO\">Lomburrinho</link>"
 
 #. STRINGS.CREATURES.SPECIES.STEGO.DESC
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.SPECIES.STEGO.DESC"
-#| msgid ""
-#| "Lumbs are non-hostile critters that subsist on <link=\"VINEMOTHER\">Ovagro</link> "
-#| "vines.\n"
-#| "\n"
-#| "When they stomp heavily near <link=\"PLANTS\">plants</link>, the commotion causes "
-#| "harvestable items to fall to the ground."
 msgctxt "STRINGS.CREATURES.SPECIES.STEGO.DESC"
 msgid ""
 "Lumbs are non-hostile critters that subsist on <link=\"VINEMOTHER\">Ovagro</link> vines and "
@@ -65158,8 +65150,8 @@ msgid ""
 "When they stomp heavily near <link=\"PLANTS\">plants</link>, the commotion causes "
 "harvestable items to fall to the ground."
 msgstr ""
-"Lomburros são criaturas não-hostis que se alimentam de vinhas de "
-"<link=\"VINEMOTHER\">Figocaxi</link>.\n"
+"Lomburros são criaturas não hostis que se alimentam de vinhas de "
+"<link=\"VINEMOTHER\">Figocaxi</link> e excretam <link=\"PEAT\">Turfa</link>.\n"
 "\n"
 "Quando batem seus pés fortemente no chão perto das <link=\"PLANTS\">plantas</link>, toda "
 "essa comoção faz com que os itens coletáveis caiam no chão."
@@ -65175,12 +65167,9 @@ msgid "<link=\"STEGO\">Lumb</link>"
 msgstr "<link=\"STEGO\">Lomburro</link>"
 
 #. STRINGS.CREATURES.SPECIES.STEGO.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.CREATUREMANIPULATORWORKING.NAME"
-#| msgid "Poking and Prodding Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.STEGO.SUBTITLE"
 msgid "Peat-Producing Critter"
-msgstr "Cutucando e Provocando a Criatura"
+msgstr "Criatura Produtora de Turfa"
 
 #. STRINGS.CREATURES.SPECIES.SUPERWORMPLANT.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SUPERWORMPLANT.DESC"
@@ -65206,12 +65195,9 @@ msgid "<link=\"WORMPLANT\">Grubfruit Plant</link>"
 msgstr "<link=\"WORMPLANT\">Pé de Larvofruta</link>"
 
 #. STRINGS.CREATURES.SPECIES.SUPERWORMPLANT.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SUPERWORMPLANT.SUBTITLE"
 msgid "Pollinated Edible Plant"
-msgstr "Planta Comestível"
+msgstr "Planta Comestível Polinizada"
 
 #. STRINGS.CREATURES.SPECIES.SWAMPFORAGEPLANTPLANTED.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SWAMPFORAGEPLANTPLANTED.DESC"
@@ -65228,12 +65214,9 @@ msgid "<link=\"SWAMPFORAGEPLANTPLANTED\">Swamp Chard</link>"
 msgstr "<link=\"SWAMPFORAGEPLANTPLANTED\">Acelga Pantanosa</link>"
 
 #. STRINGS.CREATURES.SPECIES.SWAMPFORAGEPLANTPLANTED.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SWAMPFORAGEPLANTPLANTED.SUBTITLE"
 msgid "Edible Forage Plant"
-msgstr "Planta Comestível"
+msgstr "Planta Comestível Coletável"
 
 #. STRINGS.CREATURES.SPECIES.SWAMPHARVESTPLANT.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SWAMPHARVESTPLANT.DESC"
@@ -65255,9 +65238,6 @@ msgid "<link=\"SWAMPHARVESTPLANT\">Bog Bucket</link>"
 msgstr "<link=\"SWAMPHARVESTPLANT\">Balde do Pântano</link>"
 
 #. STRINGS.CREATURES.SPECIES.SWAMPHARVESTPLANT.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SWAMPHARVESTPLANT.SUBTITLE"
 msgid "Edible Plant"
 msgstr "Planta Comestível"
@@ -65283,12 +65263,9 @@ msgid "<link=\"SWAMPLILY\">Balm Lily</link>"
 msgstr "<link=\"SWAMPLILY\">Lírio Milagroso</link>"
 
 #. STRINGS.CREATURES.SPECIES.SWAMPLILY.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.STATUSITEMS.ORIGINALPLANTMUTATION.NAME"
-#| msgid "Original Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.SWAMPLILY.SUBTITLE"
 msgid "Medicinal Plant"
-msgstr "Planta Original"
+msgstr "Planta Medicinal"
 
 #. STRINGS.CREATURES.SPECIES.TOEPLANT.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.TOEPLANT.DESC"
@@ -65315,9 +65292,6 @@ msgid "<link=\"TOEPLANT\">Tranquil Toes</link>"
 msgstr "<link=\"TOEPLANT\">Dedinho-Tranquilo</link>"
 
 #. STRINGS.CREATURES.SPECIES.TOEPLANT.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BULBLOOM.SUBTITLE"
-#| msgid "Decor Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.TOEPLANT.SUBTITLE"
 msgid "Decor Plant"
 msgstr "Planta Decorativa"
@@ -65422,12 +65396,9 @@ msgid "<link=\"VINEMOTHER\">Ovagro Node</link>"
 msgstr "<link=\"VINEMOTHER\">Figocaxi</link>"
 
 #. STRINGS.CREATURES.SPECIES.VINEMOTHER.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.VINEMOTHER.SUBTITLE"
 msgid "Edible Vining Plant"
-msgstr "Planta Comestível"
+msgstr "Planta Comestível Trepadeira"
 
 #. STRINGS.CREATURES.SPECIES.WATERCUPS.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.WATERCUPS.DESC"
@@ -65454,9 +65425,6 @@ msgid "<link=\"WATERCUPS\">Husha Cups</link>"
 msgstr "<link=\"WATERCUPS\">Sussulírio</link>"
 
 #. STRINGS.CREATURES.SPECIES.WATERCUPS.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BULBLOOM.SUBTITLE"
-#| msgid "Decor Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.WATERCUPS.SUBTITLE"
 msgid "Decor Plant"
 msgstr "Planta Decorativa"
@@ -65486,9 +65454,6 @@ msgid "<link=\"WINECUPS\">Mellow Mallow</link>"
 msgstr "<link=\"WINECUPS\">Malva Mansa</link>"
 
 #. STRINGS.CREATURES.SPECIES.WINECUPS.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BULBLOOM.SUBTITLE"
-#| msgid "Decor Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.WINECUPS.SUBTITLE"
 msgid "Decor Plant"
 msgstr "Planta Decorativa"
@@ -65522,12 +65487,9 @@ msgid "<link=\"FORESTTREE\">Arbor Tree</link>"
 msgstr "<link=\"FORESTTREE\">Árvore Arbórea</link>"
 
 #. STRINGS.CREATURES.SPECIES.WOOD_TREE.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.UI.SPACEDESTINATIONS.PLANETS.SHINYPLANET.NAME"
-#| msgid "Glimmering Planet"
 msgctxt "STRINGS.CREATURES.SPECIES.WOOD_TREE.SUBTITLE"
 msgid "Lumber-Producing Plant"
-msgstr "Planeta Cintilante"
+msgstr "Planta Produtora de Madeira"
 
 #. STRINGS.CREATURES.SPECIES.WOOD_TREE_BRANCH.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.WOOD_TREE_BRANCH.DESC"
@@ -65581,12 +65543,9 @@ msgid "<link=\"WOODDEER\">Flox</link>"
 msgstr "<link=\"WOODDEER\">Raposa das Neves</link>"
 
 #. STRINGS.CREATURES.SPECIES.WOODDEER.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.CREATUREMANIPULATORWORKING.NAME"
-#| msgid "Poking and Prodding Critter"
 msgctxt "STRINGS.CREATURES.SPECIES.WOODDEER.SUBTITLE"
 msgid "Wood-Producing Critter"
-msgstr "Cutucando e Provocando a Criatura"
+msgstr "Criatura Produtora de Madeira"
 
 #. STRINGS.CREATURES.SPECIES.WORMPLANT.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.WORMPLANT.DESC"
@@ -65614,12 +65573,9 @@ msgid "<link=\"WORMPLANT\">Spindly Grubfruit Plant</link>"
 msgstr "<link=\"WORMPLANT\">Pé de Larvofruta Magrela</link>"
 
 #. STRINGS.CREATURES.SPECIES.WORMPLANT.SUBTITLE
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.BOGBUCKET.SUBTITLE"
-#| msgid "Edible Plant"
 msgctxt "STRINGS.CREATURES.SPECIES.WORMPLANT.SUBTITLE"
 msgid "Unpollinated Edible Plant"
-msgstr "Planta Comestível"
+msgstr "Planta Comestível Não Polinizada"
 
 #. STRINGS.CREATURES.STATS.AGE.NAME
 msgctxt "STRINGS.CREATURES.STATS.AGE.NAME"
@@ -65909,14 +65865,13 @@ msgstr ""
 "Umidade pode ser restaurada ao submergir a criatura em <style=\"KKeyword\">Líquido</style>"
 
 #. STRINGS.CREATURES.STATS.PHOTOSYNTHESIS.NAME
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.STATS.ILLUMINATION.NAME"
-#| msgid "Illumination"
 msgctxt "STRINGS.CREATURES.STATS.PHOTOSYNTHESIS.NAME"
 msgid ""
 "Illumination\n"
 "    • {LUX}"
-msgstr "Iluminação"
+msgstr ""
+"Iluminação\n"
+"    • {LUX}"
 
 #. STRINGS.CREATURES.STATS.PHOTOSYNTHESIS.TOOLTIP
 msgctxt "STRINGS.CREATURES.STATS.PHOTOSYNTHESIS.TOOLTIP"
@@ -66840,15 +66795,13 @@ msgid "Milking Ready"
 msgstr "Pronta para Ordenha"
 
 #. STRINGS.CREATURES.STATUSITEMS.FISHMILKFULL.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.STATUSITEMS.FISHMILKFULL.TOOLTIP"
-#| msgid "This critter is full of <style=\"KKeyword\">Ovolene</style> and ready to be milked"
 msgctxt "STRINGS.CREATURES.STATUSITEMS.FISHMILKFULL.TOOLTIP"
 msgid ""
 "This critter is <style=\"KKeyword\">Happy</style> and full of <style=\"KKeyword\">Ovolene</"
 "style>... it's ready to be milked"
 msgstr ""
-"Essa criatura está cheia de <style=\"KKeyword\">Ovolene</style> e pronta para ser ordenhada"
+"Essa criatura está <style=\"KKeyword\">feliz</style> e cheia de "
+"<style=\"KKeyword\">Ovolene</style>... está pronta para ser ordenhada"
 
 #. STRINGS.CREATURES.STATUSITEMS.FLEEING.NAME
 msgctxt "STRINGS.CREATURES.STATUSITEMS.FLEEING.NAME"
@@ -67037,21 +66990,11 @@ msgid "Current physical status: {healthState}"
 msgstr "Estado físico atual: {healthState}"
 
 #. STRINGS.CREATURES.STATUSITEMS.HIDINGFROMMETEORS.NAME
-#, fuzzy
-#| msgctxt "STRINGS.EQUIPMENT.PREFABS.CLOTHING_GLOVES.FACADES.ATHLETE.NAME"
-#| msgid "Racing Gloves"
 msgctxt "STRINGS.CREATURES.STATUSITEMS.HIDINGFROMMETEORS.NAME"
 msgid "Taking Cover"
-msgstr "Luvas de Corrida"
+msgstr "Se Protegendo"
 
 #. STRINGS.CREATURES.STATUSITEMS.HIDINGFROMMETEORS.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.STATUSITEMS.PUFFER_SHARING_AIR.TOOLTIP"
-#| msgid ""
-#| "This critter is letting a Duplicant consume its stored <style=\"KKeyword\">Oxygen</"
-#| "style>\n"
-#| "\n"
-#| "It will then return to normal size"
 msgctxt "STRINGS.CREATURES.STATUSITEMS.HIDINGFROMMETEORS.TOOLTIP"
 msgid ""
 "This critter is burrowing underground to escape a <style=\"KKeyword\">Meteor Shower</"
@@ -67059,10 +67002,10 @@ msgid ""
 "\n"
 "It will resurface once the meteors stop falling"
 msgstr ""
-"Essa criatura está deixando um Duplicante consumir seu <style=\"KKeyword\">Oxigênio</style> "
-"armazenado\n"
+"Essa criatura está escavando sob o chão para escapar de uma <style=\"KKeyword\">Chuva de "
+"Meteoros</style>\n"
 "\n"
-"Ela então retornará ao seu tamanho normal"
+"Assim que os meteoros pararem de cair, ela voltará à superfície"
 
 #. STRINGS.CREATURES.STATUSITEMS.HIGH_YIELD.LINE_ITEM
 msgctxt "STRINGS.CREATURES.STATUSITEMS.HIGH_YIELD.LINE_ITEM"
@@ -68438,15 +68381,15 @@ msgid "This {1} was printed on <b>Cycle {0}</b>"
 msgstr "Este(a) {1} foi impresso(a) no <b>Ciclo {0}</b>"
 
 #. STRINGS.DUPLICANTS.ARRIVALTIME_TOOLTIP_NEGATIVE
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.ARRIVALTIME_TOOLTIP"
-#| msgid "This {1} was printed on <b>Cycle {0}</b>"
 msgctxt "STRINGS.DUPLICANTS.ARRIVALTIME_TOOLTIP_NEGATIVE"
 msgid ""
 "This {1} was printed on <b>Cycle {0}</b>\n"
 "\n"
 "Their existence precedes ours"
-msgstr "Este(a) {1} foi impresso(a) no <b>Ciclo {0}</b>"
+msgstr ""
+"Este(a) {1} foi impresso(a) no <b>Ciclo {0}</b>\n"
+"\n"
+"Sua existência antecede a nossa"
 
 #. STRINGS.DUPLICANTS.ATTRIBUTES.AIRCONSUMPTIONRATE.DESC
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.AIRCONSUMPTIONRATE.DESC"
@@ -69549,17 +69492,11 @@ msgid "Viable Temperature Range"
 msgstr "Faixa de Temperatura Viável"
 
 #. STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.DESC
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDAMOUNT.DESC"
-#| msgid "Plant production relative to the base crop"
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.DESC"
 msgid "Plant production relative to the base crop"
-msgstr "Produção da planta em relação a colheita base"
+msgstr "Produção da planta em relação à colheita base"
 
 #. STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.NAME
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDAMOUNT.NAME"
-#| msgid "Yield Amount"
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.NAME"
 msgid "Yield Amount"
 msgstr "Quantidade da Colheita"
@@ -70333,17 +70270,12 @@ msgid "Coughing"
 msgstr "Tossindo"
 
 #. STRINGS.DUPLICANTS.CHORES.COUGH.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.CHORES.COUGH.TOOLTIP"
-#| msgid ""
-#| "Coughing is a symptom of <link=\"SLIMESICKNESS\">Slimelung</link> and spreads airborne "
-#| "<style=\"KKeyword\">Germs</style>"
 msgctxt "STRINGS.DUPLICANTS.CHORES.COUGH.TOOLTIP"
 msgid ""
 "Coughing is a symptom of <link=\"SLIMELUNG\">Slimelung</link> and spreads airborne "
 "<style=\"KKeyword\">Germs</style>"
 msgstr ""
-"Tossir é um sinal de <link=\"SLIMESICKNESS\">Pulmão de Limo</link> e também espalha "
+"Tossir é um sinal de <link=\"SLIMELUNG\">Pulmão de Limo</link> e também espalha "
 "<style=\"KKeyword\">Germes</style> aéreos"
 
 #. STRINGS.DUPLICANTS.CHORES.CROP_TEND.NAME
@@ -71510,12 +71442,9 @@ msgid "Disallowed by consumable permissions"
 msgstr "Proibido por permissões de consumo"
 
 #. STRINGS.DUPLICANTS.CHORES.PRECONDITIONS.IS_CREATURE_AVAILABLE_FOR_FIXED_CAPTURE
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.CHORES.PRECONDITIONS.IS_CREATURE_AVAILABLE_FOR_RANCHING"
-#| msgid "No Critters Ready"
 msgctxt "STRINGS.DUPLICANTS.CHORES.PRECONDITIONS.IS_CREATURE_AVAILABLE_FOR_FIXED_CAPTURE"
 msgid "No Critters in Range"
-msgstr "Nenhuma Criatura Pronta"
+msgstr "Nenhuma Criatura no Alcance"
 
 #. STRINGS.DUPLICANTS.CHORES.PRECONDITIONS.IS_CREATURE_AVAILABLE_FOR_RANCHING
 msgctxt "STRINGS.DUPLICANTS.CHORES.PRECONDITIONS.IS_CREATURE_AVAILABLE_FOR_RANCHING"
@@ -73493,9 +73422,6 @@ msgstr ""
 "A cada vez que eles tossem, eles liberam <b>{1}</b>"
 
 #. STRINGS.DUPLICANTS.DISEASES.SLIMESICKNESS.NAME
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.DISEASES.SLIMELUNG.NAME"
-#| msgid "<link=\"SLIMELUNG\">Slimelung</link>"
 msgctxt "STRINGS.DUPLICANTS.DISEASES.SLIMESICKNESS.NAME"
 msgid "<link=\"SLIMELUNG\">Slimelung</link>"
 msgstr "<link=\"SLIMELUNG\">Pulmão de Limo</link>"
@@ -73811,94 +73737,62 @@ msgstr ""
 "Parece divertido!"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.NAME
-#, fuzzy
-#| msgctxt "STRINGS.COLONY_ACHIEVEMENTS.MISC_REQUIREMENTS.REACH_SPACE_ANY_DESTINATION"
-#| msgid "Space Race"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.NAME"
 msgid "Space Racer Ride"
-msgstr "Corrida Espacial"
+msgstr "Passeio no Corredor Espacial"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.TELEPHONELONGDISTANCE.TOOLTIP"
-#| msgid ""
-#| "This Duplicant is feeling sociable after chatting on the phone with someone across "
-#| "space\n"
-#| "\n"
-#| "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP"
 msgid ""
 "This Duplicant is feeling brave after an exciting roller coaster ride\n"
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Este Duplicante está se sentindo sociável depois de ter conversado no telefone com alguém "
-"através do espaço\n"
+"Este Duplicante está se sentindo corajoso depois de uma emocionante viagem de montanha-"
+"russa\n"
 "\n"
 "Atividades de lazer aumentam o <style=\"KKeyword\">Moral</style> dos Duplicantes"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.DANCED.TOOLTIP"
-#| msgid ""
-#| "This Duplicant had a chance to cut loose!\n"
-#| "\n"
-#| "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1"
 msgid ""
 "This Duplicant's feeling sharp after a recent \"test flight\"\n"
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Este Duplicante foi possuído pelo ritmo ragatanga!\n"
+"Este Duplicante está se sentindo afiado depois de uma recente \"missão de teste\"\n"
 "\n"
 "Atividades de lazer aumentam o <style=\"KKeyword\">Moral</style> dos Duplicantes"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME
-#, fuzzy
-#| msgctxt "STRINGS.CREATURES.PLANT_MUTATIONS.BLOOMS.NAME"
-#| msgid "Blooming"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME"
 msgid "Zooming"
-msgstr "Brotando"
+msgstr "Acelerando"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.CHORES.BANSHEE_WAIL.TOOLTIP"
-#| msgid ""
-#| "This Duplicant is emitting ear-piercing shrieks to relieve pent-up "
-#| "<style=\"KKeyword\">Stress</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.TOOLTIP"
 msgid ""
 "This Duplicant is riding a roller coaster!\n"
 "\n"
 "It's helping them release pent-up <style=\"KKeyword\">Stress</style>"
 msgstr ""
-"Este Duplicante está emitindo sons de estourar o tímpano para tentar aliviar o "
-"<style=\"KKeyword\">Estresse</style> preso"
+"Este Duplicante está na montanha-russa!\n"
+"\n"
+"Isso está ajudando a liberar seu <style=\"KKeyword\">Estresse</style> preso"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.NAME
-#, fuzzy
-#| msgctxt "STRINGS.COLONY_ACHIEVEMENTS.MISC_REQUIREMENTS.REACH_SPACE_ANY_DESTINATION"
-#| msgid "Space Race"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.NAME"
 msgid "Turbo Space Racer Ride"
-msgstr "Corrida Espacial"
+msgstr "Passeio Turbo no Corredor Espacial"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.BEACHCHAIRLIT.TOOLTIP"
-#| msgid ""
-#| "This Duplicant had an amazing experience at the Beach\n"
-#| "\n"
-#| "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP"
 msgid ""
 "This Duplicant is still buzzing from a ride at top speed\n"
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Este Duplicante teve uma experiência incrível na Praia\n"
+"Este Duplicante ainda está animado por viajar no limite da velocidade\n"
 "\n"
 "Atividades de lazer aumentam o <style=\"KKeyword\">Moral</style> dos Duplicantes"
 
@@ -75176,11 +75070,6 @@ msgid "Contracted: Slimelung"
 msgstr "Contraiu: Pulmão de Limo"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.FEELINGSICKSLIMEGERMS.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.FEELINGSICKSLIMEGERMS.TOOLTIP"
-#| msgid ""
-#| "This Duplicant contracted <link=\"SLIMESICKNESS\">Slimelung</link> after a recent "
-#| "<style=\"KKeyword\">Germ</style> exposure and will begin exhibiting symptoms shortly"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.FEELINGSICKSLIMEGERMS.TOOLTIP"
 msgid ""
 "This Duplicant contracted <link=\"SLIMELUNG\">Slimelung</link> after a recent "
@@ -76172,21 +76061,15 @@ msgid "Played in Sandpit"
 msgstr "Brincou na Caixa de Areia"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.SAUNA.TOOLTIP"
-#| msgid ""
-#| "This Duplicant just had a relaxing time in a sauna\n"
-#| "\n"
-#| "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.TOOLTIP"
 msgid ""
 "This Duplicant is feeling beachy after building a sand sculpture\n"
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Este Duplicante teve um ótimo momento de relaxamento em uma sauna\n"
+"Este Duplicante está com vontade de praia depois de construir uma escultura de areia\n"
 "\n"
-"Atividades de lazer aumentam a <style=\"KKeyword\">Moral</style> dos Duplicantes"
+"Atividades de lazer aumentam o <style=\"KKeyword\">Moral</style> dos Duplicantes"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME"
@@ -76751,11 +76634,6 @@ msgid "Slimelung Antibodies"
 msgstr "Anticorpos para Pulmão de Limo"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.SLIMESICKNESSRECOVERY.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.SLIMESICKNESSRECOVERY.TOOLTIP"
-#| msgid ""
-#| "This Duplicant recently recovered from <link=\"SLIMESICKNESS\">Slimelung</link> and is "
-#| "temporarily immune to the <style=\"KKeyword\">Disease</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.SLIMESICKNESSRECOVERY.TOOLTIP"
 msgid ""
 "This Duplicant recently recovered from <link=\"SLIMELUNG\">Slimelung</link> and is "
@@ -77648,13 +77526,6 @@ msgid "Job Tier Request"
 msgstr "Pedido do Nível de Trabalho"
 
 #. STRINGS.DUPLICANTS.NEEDS.FOOD_QUALITY.EXPECTATION_TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.NEEDS.FOOD_QUALITY.EXPECTATION_TOOLTIP"
-#| msgid ""
-#| "Each Duplicant has a minimum quality of <style=\"KKeyword\">Food</style> they'll "
-#| "tolerate eating.\n"
-#| "This Duplicant desires <b>Tier {0}<b> or better <style=\"KKeyword\">Food</style>, and "
-#| "becomes <style=\"KKeyword\">Stressed</style> when they eat meals of lower quality."
 msgctxt "STRINGS.DUPLICANTS.NEEDS.FOOD_QUALITY.EXPECTATION_TOOLTIP"
 msgid ""
 "Each Duplicant has a minimum quality of <style=\"KKeyword\">Food</style> they'll tolerate "
@@ -77664,8 +77535,9 @@ msgid ""
 msgstr ""
 "Cada Duplicante possui uma qualidade mínima de <style=\"KKeyword\">Alimento</style> que "
 "eles toleram comer.\n"
-"Este Duplicante deseja <style=\"KKeyword\">Alimento</style> <b>Nível {0}</b> ou melhor e "
-"ficará <style=\"KKeyword\">Estressado</style> se comer refeições de menor qualidade."
+"\n"
+"Este Duplicante deseja <style=\"KKeyword\">Alimentos</style> de <b>Nível {0}</b> ou melhor "
+"e ficará <style=\"KKeyword\">Estressado</style> se comer refeições de menor qualidade."
 
 #. STRINGS.DUPLICANTS.NEEDS.FOOD_QUALITY.FOODQUALITY
 msgctxt "STRINGS.DUPLICANTS.NEEDS.FOOD_QUALITY.FOODQUALITY"
@@ -78398,12 +78270,9 @@ msgstr ""
 "esteja com medo de dormir."
 
 #. STRINGS.DUPLICANTS.PERSONALITIES.ZOE.NAME
-#, fuzzy
-#| msgctxt "STRINGS.NAMEGEN.DUPLICANT.NAME.MALE.JOE"
-#| msgid "Joe"
 msgctxt "STRINGS.DUPLICANTS.PERSONALITIES.ZOE.NAME"
 msgid "Zoe"
-msgstr "Joe"
+msgstr "Zoe"
 
 #. STRINGS.DUPLICANTS.RACE
 msgctxt "STRINGS.DUPLICANTS.RACE"
@@ -81136,13 +81005,6 @@ msgid "No Outhouses built"
 msgstr "Sem Privadas construídas"
 
 #. STRINGS.DUPLICANTS.STATUSITEMS.NOTOILETS.NOTIFICATION_TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.NOTOILETS.NOTIFICATION_TOOLTIP"
-#| msgid ""
-#| "<link=\"OUTHOUSE\">Outhouses</link> can be built from the <b>Plumbing Tab</b> {Hotkey/"
-#| "Plan5}.\n"
-#| "\n"
-#| "These Duplicants are in need of an <link=\"OUTHOUSE\">Outhouse</link>:"
 msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.NOTOILETS.NOTIFICATION_TOOLTIP"
 msgid ""
 "<link=\"OUTHOUSE\">Outhouses</link> can be built from the <b>Plumbing Tab</b> {Hotkey/"
@@ -81151,18 +81013,11 @@ msgid ""
 "These Duplicants are in need of an <link=\"OUTHOUSE\">Outhouse</link>:"
 msgstr ""
 "<link=\"OUTHOUSE\">Privadas</link> podem ser construídas a partir da <b>Aba Canos</"
-"b>{Hotkey/Plan5}.\n"
+"b>{Hotkey/Plan6}.\n"
 "\n"
 "Estes Duplicantes estão precisando de uma <link=\"OUTHOUSE\">Privada</link>:"
 
 #. STRINGS.DUPLICANTS.STATUSITEMS.NOTOILETS.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.NOTOILETS.TOOLTIP"
-#| msgid ""
-#| "There are no <link=\"OUTHOUSE\">Outhouses</link> available for this Duplicant\n"
-#| "\n"
-#| "<link=\"OUTHOUSE\">Outhouses</link> can be built from the <b>Plumbing Tab</b> {Hotkey/"
-#| "Plan5}"
 msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.NOTOILETS.TOOLTIP"
 msgid ""
 "There are no <link=\"OUTHOUSE\">Outhouses</link> available for this Duplicant\n"
@@ -81172,7 +81027,7 @@ msgstr ""
 "Não existem <link=\"OUTHOUSE\">Privadas</link> disponíveis para este Duplicante\n"
 "\n"
 "<link=\"OUTHOUSE\">Privadas</link> podem ser construídas a partir da <b>Aba Canos</b> "
-"{Hotkey/Plan5}"
+"{Hotkey/Plan6}"
 
 #. STRINGS.DUPLICANTS.STATUSITEMS.NOUSABLETOILETS.NAME
 msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.NOUSABLETOILETS.NAME"
@@ -82204,14 +82059,6 @@ msgstr ""
 "Estes Duplicantes fizeram bagunças que precisam ser limpas:\n"
 
 #. STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGBLADDER.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGBLADDER.TOOLTIP"
-#| msgid ""
-#| "This poor Duplicant couldn't find an <link=\"OUTHOUSE\">Outhouse</link> in time and is "
-#| "super embarrassed\n"
-#| "\n"
-#| "<link=\"OUTHOUSE\">Outhouses</link> can be built from the <b>Plumbing Tab</b> {Hotkey/"
-#| "Plan5}"
 msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGBLADDER.TOOLTIP"
 msgid ""
 "This poor Duplicant couldn't find an <link=\"OUTHOUSE\">Outhouse</link> in time and is "
@@ -82223,7 +82070,7 @@ msgstr ""
 "e está super envergonhado\n"
 "\n"
 "<link=\"OUTHOUSE\">Privadas</link> podem ser construídas a partir da <b>Aba Canos</"
-"b>{Hotkey/Plan5}"
+"b>{Hotkey/Plan6}"
 
 #. STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGOIL.NAME
 msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGOIL.NAME"
@@ -82248,14 +82095,6 @@ msgstr ""
 "Esses Duplicantes fizeram bagunças que exigem limpeza:\n"
 
 #. STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGOIL.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGOIL.TOOLTIP"
-#| msgid ""
-#| "This Bionic Duplicant couldn't get to a <link=\"GUNKEMPTIER\">Gunk Extractor</link> in "
-#| "time and got desperate\n"
-#| "\n"
-#| "<link=\"GUNKEMPTIER\">Gunk Extractors</link> can be built from the <b>Plumbing Tab</b> "
-#| "{Hotkey/Plan5}"
 msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.STRESSFULLYEMPTYINGOIL.TOOLTIP"
 msgid ""
 "This Bionic Duplicant couldn't get to a <link=\"GUNKEMPTIER\">Gunk Extractor</link> in time "
@@ -82268,7 +82107,7 @@ msgstr ""
 "Sujo</link> a tempo e ficou desesperado\n"
 "\n"
 "<link=\"GUNKEMPTIER\">Extratores de Óleo Sujo</link> podem ser construídos na <b>Aba Canos</"
-"b> {Hotkey/Plan5}"
+"b> {Hotkey/Plan6}"
 
 #. STRINGS.DUPLICANTS.STATUSITEMS.STRESSVOMITING.NAME
 msgctxt "STRINGS.DUPLICANTS.STATUSITEMS.STRESSVOMITING.NAME"
@@ -85185,24 +85024,14 @@ msgid ""
 msgstr "Concede a um Duplicante Biônico as habilidades de ajustar e soldar à vontade."
 
 #. STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.NAME
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.NAME"
-#| msgid "<link=\"BOOSTEROP1\">Electrical Engineering Booster</link>"
 msgctxt "STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.NAME"
 msgid "<link=\"BOOSTEROP1\">Engineering Booster</link>"
-msgstr "<link=\"BOOSTEROP1\">Reforço de Engenharia Elétrica</link>"
+msgstr "<link=\"BOOSTEROP1\">Reforço de Engenharia</link>"
 
 #. STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.SHORT_DESC
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.SHORT_DESC"
-#| msgid ""
-#| "Starts with a preinstalled <b><link=\"BOOSTEROP1\">Electrical Engineering Booster</"
-#| "link></b>"
 msgctxt "STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.SHORT_DESC"
 msgid "Starts with a preinstalled <b><link=\"BOOSTEROP1\">Engineering Booster</link></b>"
-msgstr ""
-"Começa com um <b><link=\"BOOSTEROP1\">Reforço de Engenharia Elétrica</link></b> pré-"
-"instalado"
+msgstr "Começa com um <b><link=\"BOOSTEROP1\">Reforço de Engenharia</link></b> pré-instalado"
 
 #. STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.SHORT_DESC_TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_OP1.SHORT_DESC_TOOLTIP"
@@ -86366,17 +86195,12 @@ msgid "<link=\"FROZENINK\">Frozen Squid Ink</link>"
 msgstr "<link=\"FROZENINK\">Tinta de Lula Congelada</link>"
 
 #. STRINGS.ELEMENTS.FROZENPHYTOOIL.DESC
-#, fuzzy
-#| msgctxt "STRINGS.ELEMENTS.FROZENPHYTOOIL.DESC"
-#| msgid ""
-#| "Frozen Phyto Oil is thick, slippery <link=\"SLIME\">Slime</link> extract, frozen into a "
-#| "<link=\"ELEMENTSSOLID\">Solid</link> state."
 msgctxt "STRINGS.ELEMENTS.FROZENPHYTOOIL.DESC"
 msgid ""
 "Frozen Phyto Oil is thick, slippery <link=\"SLIMEMOLD\">Slime</link> extract, frozen into a "
 "<link=\"ELEMENTSSOLID\">Solid</link> state."
 msgstr ""
-"O Óleo Fito Congelado é um extrato de purê de <link=\"SLIME\">Limo</link> espesso e "
+"O Óleo Fito Congelado é um extrato de <link=\"SLIMEMOLD\">Limo</link> espesso e "
 "escorregadio congelado em um estado <link=\"ELEMENTSSOLID\">Sólido</link>."
 
 #. STRINGS.ELEMENTS.FROZENPHYTOOIL.NAME
@@ -87918,18 +87742,13 @@ msgid "<link=\"PHOSPHORUSGAS\">Phosphorus Gas</link>"
 msgstr "<link=\"PHOSPHORUSGAS\">Gás de Fósforo</link>"
 
 #. STRINGS.ELEMENTS.PHYTOOIL.DESC
-#, fuzzy
-#| msgctxt "STRINGS.ELEMENTS.PHYTOOIL.DESC"
-#| msgid ""
-#| "Phyto Oil is a thick, slippery <link=\"ELEMENTSLIQUID\">Liquid</link> extracted from "
-#| "pureed <link=\"SLIME\">Slime</link>."
 msgctxt "STRINGS.ELEMENTS.PHYTOOIL.DESC"
 msgid ""
 "Phyto Oil is a thick, slippery <link=\"ELEMENTSLIQUID\">Liquid</link> extracted from pureed "
 "<link=\"SLIMEMOLD\">Slime</link>."
 msgstr ""
 "Óleo Fito é um <link=\"ELEMENTSLIQUID\">Líquido</link> espesso e escorregadio extraído do "
-"purê de <link=\"SLIME\">Limo</link>."
+"purê de <link=\"SLIMEMOLD\">Limo</link>."
 
 #. STRINGS.ELEMENTS.PHYTOOIL.NAME
 msgctxt "STRINGS.ELEMENTS.PHYTOOIL.NAME"
@@ -88927,11 +88746,6 @@ msgid "<link=\"TUNGSTENDISELENIDE\">Tungsten Diselenide</link>"
 msgstr "<link=\"TUNGSTENDISELENIDE\">Diseleneto de Tungstênio</link>"
 
 #. STRINGS.ELEMENTS.TUNGSTENDISELENIDEGAS.DESC
-#, fuzzy
-#| msgctxt "STRINGS.ELEMENTS.TUNGSTENDISELENIDEGAS.DESC"
-#| msgid ""
-#| "(WSe<sub>2</sub>) Tungsten Diselenide Gasis a superheated <link=\"REFINEDMETAL\">Metal</"
-#| "link> compound in a <link=\"ELEMENTSGAS\">Gaseous</link> state."
 msgctxt "STRINGS.ELEMENTS.TUNGSTENDISELENIDEGAS.DESC"
 msgid ""
 "(WSe<sub>2</sub>) Tungsten Diselenide Gas is a superheated <link=\"REFINEDMETAL\">Metal</"
@@ -94066,12 +93880,9 @@ msgid "Backspace"
 msgstr "Backspace"
 
 #. STRINGS.INPUT.CAPS_LOCK
-#, fuzzy
-#| msgctxt "STRINGS.BUILDINGS.PREFABS.DOOR.CONTROL_STATE.CLOSE.NAME"
-#| msgid "Lock"
 msgctxt "STRINGS.INPUT.CAPS_LOCK"
 msgid "Caps Lock"
-msgstr "Trancado"
+msgstr "Caps Lock"
 
 #. STRINGS.INPUT.CTRL
 msgctxt "STRINGS.INPUT.CTRL"
@@ -94114,12 +93925,9 @@ msgid "Mouse"
 msgstr "Mouse"
 
 #. STRINGS.INPUT.MOUSE_LEFT
-#, fuzzy
-#| msgctxt "STRINGS.INPUT.MOUSE"
-#| msgid "Mouse"
 msgctxt "STRINGS.INPUT.MOUSE_LEFT"
 msgid "Left Mouse"
-msgstr "Mouse"
+msgstr "Mouse Esquerdo"
 
 #. STRINGS.INPUT.MOUSE_MIDDLE
 msgctxt "STRINGS.INPUT.MOUSE_MIDDLE"
@@ -94127,12 +93935,11 @@ msgid "Middle Mouse"
 msgstr "Clique do Meio"
 
 #. STRINGS.INPUT.MOUSE_RIGHT
-#, fuzzy
 #| msgctxt "STRINGS.GAMEPLAY_EVENTS.TIMES.NOW"
 #| msgid "Right now"
 msgctxt "STRINGS.INPUT.MOUSE_RIGHT"
 msgid "Right Mouse"
-msgstr "Agora"
+msgstr "Mouse Direito"
 
 #. STRINGS.INPUT.MOUSE_SCROLL_DOWN
 msgctxt "STRINGS.INPUT.MOUSE_SCROLL_DOWN"
@@ -94765,12 +94572,9 @@ msgid "Mop"
 msgstr "Secar"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.MOVERELOCATETO
-#, fuzzy
-#| msgctxt "STRINGS.UI.USERMENUACTIONS.PICKUPABLEMOVE.NAME"
-#| msgid "Relocate To"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.MOVERELOCATETO"
 msgid "Move To/Relocate To"
-msgstr "Mudar para"
+msgstr "Mover para / Relocar para"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.NAME
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.NAME"
@@ -94878,57 +94682,36 @@ msgid "Base Build Menu"
 msgstr "Menu Construir Base"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN10
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN9"
-#| msgid "Furniture Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN10"
 msgid "Furniture Build Menu"
 msgstr "Menu Construir Móveis"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN11
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN10"
-#| msgid "Station Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN11"
 msgid "Station Build Menu"
 msgstr "Menu Construir Estação"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN12
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN11"
-#| msgid "Utility Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN12"
 msgid "Utility Build Menu"
-msgstr "Menu Construir Utilitário"
+msgstr "Menu Construir Utilitários"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN13
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN12"
-#| msgid "Automation Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN13"
 msgid "Automation Build Menu"
 msgstr "Menu Construir Automação"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN14
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN13"
-#| msgid "Shipping Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN14"
 msgid "Shipping Build Menu"
 msgstr "Menu Construir Logística"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN15
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN14"
-#| msgid "Rocketry Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN15"
 msgid "Rocketry Build Menu"
 msgstr "Menu Construir Foguetismo"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN16
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN15"
-#| msgid "Radiation Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN16"
 msgid "Radiation Build Menu"
 msgstr "Menu Construir Radiação"
@@ -94949,41 +94732,26 @@ msgid "Food Build Menu"
 msgstr "Menu Construir Alimento"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN5
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN1"
-#| msgid "Base Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN5"
 msgid "Farm Build Menu"
-msgstr "Menu Construir Base"
+msgstr "Menu Construir Fazenda"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN6
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN5"
-#| msgid "Plumbing Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN6"
 msgid "Plumbing Build Menu"
 msgstr "Menu Construir Canos"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN7
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN6"
-#| msgid "Ventilation Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN7"
 msgid "Ventilation Build Menu"
 msgstr "Menu Construir Tubos"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN8
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN7"
-#| msgid "Refinement Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN8"
 msgid "Refinement Build Menu"
 msgstr "Menu Construir Refinar"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN9
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN8"
-#| msgid "Medicine Build Menu"
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN9"
 msgid "Medicine Build Menu"
 msgstr "Menu Construir Saúde"
@@ -95285,29 +95053,21 @@ msgid ""
 msgstr "Concede a um Duplicante Biônico as habilidades de ajustar e soldar à vontade."
 
 #. STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP1.NAME
-#, fuzzy
-#| msgctxt "STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP1.NAME"
-#| msgid "<link=\"BOOSTEROP1\">Electrical Engineering Booster</link>"
 msgctxt "STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP1.NAME"
 msgid "<link=\"BOOSTEROP1\">Engineering Booster</link>"
-msgstr "<link=\"BOOSTEROP1\">Reforço de Engenharia Elétrica</link>"
+msgstr "<link=\"BOOSTEROP1\">Reforço de Engenharia</link>"
 
 #. STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP2.DESC
-#, fuzzy
-#| msgctxt "STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP2.DESC"
-#| msgid "Grants a Bionic Duplicant complete mastery of engineering skills."
 msgctxt "STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP2.DESC"
 msgid "Grants a Bionic Duplicant mastery of infrastructural construction skills."
 msgstr ""
-"Concede a um Duplicante Biônico o completo conhecimento das habilidades de engenharia."
+"Concede a um Duplicante Biônico o completo conhecimento das habilidades de engenharia de "
+"construção de infraestrutura."
 
 #. STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP2.NAME
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.TRAITS.STARTWITHBOOSTER_CONSTRUCT1.NAME"
-#| msgid "<link=\"BOOSTERCONSTRUCT1\">Construction Booster</link>"
 msgctxt "STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_OP2.NAME"
 msgid "<link=\"BOOSTEROP2\">Advanced Construction Booster</link>"
-msgstr "<link=\"BOOSTERCONSTRUCT1\">Reforço de Construção</link>"
+msgstr "<link=\"BOOSTEROP2\">Reforço de Construção Avançada</link>"
 
 #. STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_PILOT1.DESC
 msgctxt "STRINGS.ITEMS.BIONIC_BOOSTERS.BOOSTER_PILOT1.DESC"
@@ -98337,15 +98097,6 @@ msgid "<link=\"INTERMEDIATECURE\">Medical Pack</link>"
 msgstr "<link=\"INTERMEDIATECURE\">Pacote Médico</link>"
 
 #. STRINGS.ITEMS.PILLS.INTERMEDIATECURE.RECIPEDESC
-#, fuzzy
-#| msgctxt "STRINGS.ITEMS.PILLS.INTERMEDIATECURE.RECIPEDESC"
-#| msgid ""
-#| "A doctor-administered cure for moderate <link=\"DISEASE\">Diseases</link>. "
-#| "<link=\"INTERMEDIATECURE\">Medical Pack</link>s are very effective against "
-#| "<link=\"SLIMESICKNESS\">Slimelung</link>.\n"
-#| "\n"
-#| "Must be administered by a Duplicant with the <link=\"MEDICINE2\">Bedside Manner</link> "
-#| "Skill."
 msgctxt "STRINGS.ITEMS.PILLS.INTERMEDIATECURE.RECIPEDESC"
 msgid ""
 "A doctor-administered cure for moderate <link=\"DISEASE\">Diseases</link>. "
@@ -98357,10 +98108,10 @@ msgid ""
 msgstr ""
 "Uma cura administrada por um médico para <link=\"DISEASE\">Doenças</link> moderadas. "
 "<link=\"INTERMEDIATECURE\">Pacotes Médicos</link> são muito efetivos contra "
-"<link=\"SLIMESICKNESS\">Pulmão de Limo</link>.\n"
+"<link=\"SLIMELUNG\">Pulmão de Limo</link>.\n"
 "\n"
-"Precisa ser administrado por um Duplicante com a Habilidade de <link=\"MEDICINE2\">Jeitinho "
-"com Pacientes</link>."
+"Deve ser administrado por um Duplicante com a habilidade <link=\"MEDICINE2\">Jeitinho com "
+"Pacientes</link>."
 
 #. STRINGS.ITEMS.PILLS.INTERMEDIATERADPILL.DESC
 msgctxt "STRINGS.ITEMS.PILLS.INTERMEDIATERADPILL.DESC"
@@ -99399,12 +99150,6 @@ msgid "These fabricators have no recipes queued:"
 msgstr "Estes fabricadores não possuem receitas na fila de produção:"
 
 #. STRINGS.MISC.NOTIFICATIONS.FETCHINGWATERMESSAGE.MESSAGEBODY
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.FETCHINGWATERMESSAGE.MESSAGEBODY"
-#| msgid ""
-#| "By building a <link=\"LIQUIDPUMPINGSTATION\">Pitcher Pump</link> from the <b>Plumbing "
-#| "Tab</b> {Hotkey/Plan5} over a pool of liquid, my Duplicants will be able to bottle it up "
-#| "and manually deliver it wherever it needs to go."
 msgctxt "STRINGS.MISC.NOTIFICATIONS.FETCHINGWATERMESSAGE.MESSAGEBODY"
 msgid ""
 "By building a <link=\"LIQUIDPUMPINGSTATION\">Pitcher Pump</link> from the <b>Plumbing Tab</"
@@ -99412,8 +99157,8 @@ msgid ""
 "manually deliver it wherever it needs to go."
 msgstr ""
 "Ao construir uma <link=\"LIQUIDPUMPINGSTATION\">Bomba Manual</link> a partir da <b>Aba "
-"Canos</b> {Hotkey/Plan5} sobre uma poça de líquidos, meus Duplicantes poderão engarrafar "
-"líquidos e entregá-los onde for necessário."
+"Canos</b> {Hotkey/Plan6} sobre um piscina de líquido, meus Duplicantes poderão engarrafá-lo "
+"e entregá-lo manualmente onde ele for necessário."
 
 #. STRINGS.MISC.NOTIFICATIONS.FETCHINGWATERMESSAGE.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.FETCHINGWATERMESSAGE.NAME"
@@ -99566,17 +99311,6 @@ msgid "{Plant} Analysis complete!"
 msgstr "Análise de {Plant} Concluída!"
 
 #. STRINGS.MISC.NOTIFICATIONS.GUNKEDTOILET.MESSAGEBODY
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.GUNKEDTOILET.MESSAGEBODY"
-#| msgid ""
-#| "Bionic Duplicants can dump built-up <link=\"LIQUIDGUNK\">Gunk</link> into "
-#| "<link=\"REQUIREMENTCLASSTOILETTYPE\">Toilets</link> if no other options are available. "
-#| "This invariably clogs the plumbing, however, and must be removed before facilities can "
-#| "be used by other Duplicants.\n"
-#| "\n"
-#| "Building a <link=\"GUNKEMPTIER\">Gunk Extractor</link> from the <b>Plumbing Tab</b> "
-#| "{Hotkey/Plan5} will ensure that Bionic Duplicants can dispose of their waste "
-#| "appropriately."
 msgctxt "STRINGS.MISC.NOTIFICATIONS.GUNKEDTOILET.MESSAGEBODY"
 msgid ""
 "Bionic Duplicants can dump built-up <link=\"LIQUIDGUNK\">Gunk</link> into "
@@ -99587,14 +99321,14 @@ msgid ""
 "Building a <link=\"GUNKEMPTIER\">Gunk Extractor</link> from the <b>Plumbing Tab</b> {Hotkey/"
 "Plan6} will ensure that Bionic Duplicants can dispose of their waste appropriately."
 msgstr ""
-"Duplicantes Biônicos podem despejar <link=\"LIQUIDGUNK\">Óleo Sujo</link> em "
-"<link=\"BUILDCATEGORYREQUIREMENTCLASSTOILETTYPE\">Banheiros</link> se nenhuma outra opção "
-"estiver disponível. Entretanto, isso invariavelmente obstrui o encanamento e deve ser "
-"removido antes que as instalações possam ser usadas por outros Duplicantes.\n"
+"Duplicantes Biônicos podem despejar o <link=\"LIQUIDGUNK\">Óleo Sujo</link> acumulado nos "
+"<link=\"REQUIREMENTCLASSTOILETTYPE\">Banheiros</link> se nenhuma outra opção estiver "
+"disponível. No entanto, isso sempre entope o encanamento e deve ser removido antes que a "
+"instalação possa ser usada por outros Duplicantes.\n"
 "\n"
-"Construir um <link=\"GUNKEMPTIER\">Extrator de Óleo Sujo</link> na <b>Guia Encanamento</b> "
-"{Hotkey/Plan5} garantirá que os Duplicantes Biônicos possam descartar seus resíduos de "
-"maneira adequada."
+"Construir um <link=\"GUNKEMPTIER\">Extrator de Óleo Sujo</link> a partir da <b>Aba Canos</"
+"b> {Hotkey/Plan6} assegurará que os Duplicantes Biônicos possam descartar seus resíduos de "
+"forma adequada."
 
 #. STRINGS.MISC.NOTIFICATIONS.GUNKEDTOILET.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.GUNKEDTOILET.NAME"
@@ -99641,14 +99375,6 @@ msgid "No <link=\"WASHBASIN\">Wash Basin</link> built"
 msgstr "Nenhum <link=\"WASHBASIN\">Lavatório</link> construído"
 
 #. STRINGS.MISC.NOTIFICATIONS.HYGENE_NEEDED.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.HYGENE_NEEDED.TOOLTIP"
-#| msgid ""
-#| "<link=\"DISEASE\">Germs</link> are spreading in the colony because my Duplicants have "
-#| "nowhere to clean up\n"
-#| "\n"
-#| "<link=\"WASHBASIN\">Wash Basins</link> can be built from the <b>Medicine Tab</b> {Hotkey/"
-#| "Plan8}"
 msgctxt "STRINGS.MISC.NOTIFICATIONS.HYGENE_NEEDED.TOOLTIP"
 msgid ""
 "<link=\"DISEASE\">Germs</link> are spreading in the colony because my Duplicants have "
@@ -99658,10 +99384,10 @@ msgid ""
 "Plan9}"
 msgstr ""
 "<link=\"DISEASE\">Germes</link> estão se espalhando pela colônia porque meus Duplicantes "
-"não tem onde se limpar\n"
+"não têm onde se limpar\n"
 "\n"
 "<link=\"WASHBASIN\">Lavatórios</link> podem ser construídos a partir da <b>Aba Saúde</b> "
-"{Hotkey/Plan8}"
+"{Hotkey/Plan9}"
 
 #. STRINGS.MISC.NOTIFICATIONS.IMMIGRANTSLEFT.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.IMMIGRANTSLEFT.NAME"
@@ -99722,17 +99448,6 @@ msgid "Insufficient Oxygen generation"
 msgstr "Geração insuficiente de Oxigênio"
 
 #. STRINGS.MISC.NOTIFICATIONS.INSUFFICIENTOXYGENLASTCYCLE.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.INSUFFICIENTOXYGENLASTCYCLE.TOOLTIP"
-#| msgid ""
-#| "My colony is consuming more <link=\"OXYGEN\">Oxygen</link> than it is producing, and "
-#| "will run out air if I do not increase production.\n"
-#| "\n"
-#| "I should check my existing oxygen production buildings to ensure they're operating "
-#| "correctly\n"
-#| "\n"
-#| "• <link=\"OXYGEN\">Oxygen</link> produced last cycle: {EmittingRate}\n"
-#| "• Consumed last cycle: {ConsumptionRate}"
 msgctxt "STRINGS.MISC.NOTIFICATIONS.INSUFFICIENTOXYGENLASTCYCLE.TOOLTIP"
 msgid ""
 "My colony is consuming more <link=\"OXYGEN\">Oxygen</link> than it is producing, and will "
@@ -99747,7 +99462,7 @@ msgstr ""
 "Minha colônia está consumindo mais <link=\"OXYGEN\">Oxigênio</link> do que está produzindo, "
 "e ficará sem ar se eu não aumentar a produção.\n"
 "\n"
-"Eu devo checar minhas estruturas produtoras de oxigênio e garantir que elas estão "
+"Eu deveria checar minhas estruturas produtoras de oxigênio para garantir que elas estão "
 "funcionando corretamente\n"
 "\n"
 "• <link=\"OXYGEN\">Oxigênio</link> produzido no último ciclo: {EmittingRate}\n"
@@ -99899,7 +99614,6 @@ msgstr ""
 "quantidade de dados que eles podem suportar"
 
 #. STRINGS.MISC.NOTIFICATIONS.LOTS_OF_GERMS.MESSAGEBODY
-#, fuzzy
 msgctxt "STRINGS.MISC.NOTIFICATIONS.LOTS_OF_GERMS.MESSAGEBODY"
 msgid ""
 "<link=\"DISEASE\">Germs</link> such as <link=\"FOODPOISONING\">Food Poisoning</link> and "
@@ -99913,15 +99627,15 @@ msgid ""
 "Related <link=\"VIDEOS18\">Video: Plumbing and Ventilation</link>"
 msgstr ""
 "<link=\"DISEASE\">Germes</link> como <link=\"FOODPOISONING\">Intoxicação Alimentar</link> e "
-"<link=\"SLIMELUNG\">Pulmão de Limo</link> podem causar <link=\"DISEASE\">Doenças </link> em "
-"meus Duplicantes. Posso usar a <b>Painel de Germes</b> {Hotkey/Overlay9} para visualizar "
+"<link=\"SLIMELUNG\">Pulmão de Limo</link> podem causar <link=\"DISEASE\">Doenças</link> em "
+"meus Duplicantes. Posso usar o <b>Painel de Germes</b> {Hotkey/Overlay9} para visualizar "
 "todas as concentrações de germes na minha colônia e até mesmo detectar as fontes que os "
 "geram.\n"
 "\n"
-"Construir lavatórios na <b>Aba Saúde</b> {Hotkey/Plan8} perto dos banheiros da colônia dirá "
-"aos meus duplicantes que eles precisam se lavar.\n"
+"Construir Lavatórios na <b>Aba Saúde</b> {Hotkey/Plan9} perto dos banheiros da colônia dirá "
+"aos meus Duplicantes que precisam se lavar.\n"
 "\n"
-"<link=\"VIDEOS18\">Vídeo relacionado: Encanamento e Ventilação</link>"
+"Vídeo relacionado <link=\"VIDEOS18\">Encanamento e Ventilação</link>"
 
 #. STRINGS.MISC.NOTIFICATIONS.LOTS_OF_GERMS.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.LOTS_OF_GERMS.NAME"
