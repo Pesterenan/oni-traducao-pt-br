@@ -73797,21 +73797,16 @@ msgstr ""
 "Atividades de lazer aumentam o <style=\"KKeyword\">Moral</style> dos Duplicantes"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.SODAFOUNTAIN.TOOLTIP"
-#| msgid ""
-#| "This Duplicant just enjoyed a bubbly beverage\n"
-#| "\n"
-#| "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1"
 msgid ""
 "This Duplicant's turbo-speed \"test flight\" left them ready for more\n"
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Este Duplicante acabou de curtir uma bebida borbulhante\n"
+"Este Duplicante acabou de fazer um \"voo de teste\" a toda velocidade e está pronto para "
+"mais\n"
 "\n"
-"Atividades de lazer aumentam o <style=\"KKeyword\">Moral</style> dos Duplicantes"
+"Atividades de lazer aumentam a <style=\"KKeyword\">Moral</style> dos Duplicantes"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME"
@@ -77110,19 +77105,13 @@ msgid "Bouncy"
 msgstr "Saltitante"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.MODIFIERS.SAUNA.TOOLTIP"
-#| msgid ""
-#| "This Duplicant just had a relaxing time in a sauna\n"
-#| "\n"
-#| "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.TOOLTIP"
 msgid ""
 "This Duplicant has a spring in their step after bouncing around on a trampoline\n"
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Este Duplicante teve um ótimo momento de relaxamento em uma sauna\n"
+"Este Duplicante está animado após pular por aí num trampolim\n"
 "\n"
 "Atividades de lazer aumentam a <style=\"KKeyword\">Moral</style> dos Duplicantes"
 
@@ -98321,22 +98310,6 @@ msgid "LOG FRAGMENT RECOVERED"
 msgstr "FRAGMENTO DE REGISTRO RECUPERADO"
 
 #. STRINGS.LORE.BUILDINGS.PropLocker.ENTRY
-#, fuzzy
-#| msgctxt "STRINGS.LORE.BUILDINGS.PropLocker.ENTRY"
-#| msgid ""
-#| "To all employees;\n"
-#| "\n"
-#| "The facility is pleased to announced that starting this week, all Fridays will now be "
-#| "Casual Fridays!\n"
-#| "\n"
-#| "Please enjoy the clinically proven destressing benefits of casual attire by wearing your "
-#| "favorite shirt to the lab.\n"
-#| "\n"
-#| "NOTE: Any personnel found on facility premises without regulation fullbody protection "
-#| "will be put on immediate notice.\n"
-#| "\n"
-#| "Thank-you and have fun!\n"
-#| "-Admin"
 msgctxt "STRINGS.LORE.BUILDINGS.PropLocker.ENTRY"
 msgid ""
 "To all employees;\n"
@@ -98365,7 +98338,7 @@ msgstr ""
 "proteção receberá uma advertência.\n"
 "\n"
 "Obrigado e divirtam-se!\n"
-"-Administração"
+"-Admin"
 
 #. STRINGS.LORE.BUILDINGS.PropLocker.HEADER
 msgctxt "STRINGS.LORE.BUILDINGS.PropLocker.HEADER"
@@ -98622,17 +98595,6 @@ msgid "Notes on using my HUD"
 msgstr "Dicas ao usar minha interface"
 
 #. STRINGS.MISC.NOTIFICATIONS.BEING_INFECTED.MESSAGEBODY
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.BEING_INFECTED.MESSAGEBODY"
-#| msgid ""
-#| "When Duplicants come into contact with various <link=\"DISEASE\">Germs</link>, they'll "
-#| "need to expend points of <link=\"IMMUNE SYSTEM\">Immunity</link> to resist them and "
-#| "remain healthy. If repeated exposes causes their Immunity to drop to 0%, they'll be "
-#| "unable to resist germs and will contract the next disease they encounter.\n"
-#| "\n"
-#| "Doors with Access Permissions can be built from the BASE TAB<color=#F44A47> <b>[1]</b></"
-#| "color> of the <link=\"MISC\">Build menu</link> to block Duplicants from entering "
-#| "biohazardous areas while they recover their spent immunity points."
 msgctxt "STRINGS.MISC.NOTIFICATIONS.BEING_INFECTED.MESSAGEBODY"
 msgid ""
 "When Duplicants come into contact with various <link=\"DISEASE\">Germs</link>, they'll need "
@@ -98646,12 +98608,12 @@ msgid ""
 msgstr ""
 "Quando Duplicantes entram em contato com diversos <link=\"DISEASE\">Germes</link>, eles "
 "gastam pontos de <link=\"IMMUNE SYSTEM\">Imunidade</link> para resistir a eles e se "
-"manterem saudáveis. Se a exposição prolongada fazer com que a Imunidade chegue à 0%, eles "
-"serão incapazes de resistir aos germes e contrairão a próxima doença que eles encontrarem.\n"
+"manterem saudáveis. Se a exposição repetida fizer com que a Imunidade chegue a 0%, eles "
+"serão incapazes de resistir aos germes e contrairão a próxima doença que encontrarem.\n"
 "\n"
 "Portas com Permissões de Acesso podem ser construídas da ABA BASE<color=#F44A47> <b>[1]</"
-"b></color> do <link=\"MISC\">menu Construir</link> para impedir Duplicantes de entrar em "
-"áreas perigosas enquanto recuperam os pontos de imunidade gastos."
+"b></color> do <link=\"MISC\">menu Construir</link> para impedir que Duplicantes entrem em "
+"áreas de risco enquanto recuperam os pontos de imunidade gastos."
 
 #. STRINGS.MISC.NOTIFICATIONS.BEING_INFECTED.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.BEING_INFECTED.NAME"
@@ -98700,15 +98662,6 @@ msgid "This Duplicant stepped in liquid and damaged their bionic systems!"
 msgstr "Este Duplicante entrou em líquido e danificou seus sistemas biônicos!"
 
 #. STRINGS.MISC.NOTIFICATIONS.BIONICOIL.MESSAGEBODY
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.BIONICOIL.MESSAGEBODY"
-#| msgid ""
-#| "Bionic Duplicants with insufficient <link=\"LUBRICATINGOIL\">Gear Oil</link> will slow "
-#| "down significantly to avoid grinding their gears.\n"
-#| "\n"
-#| "I can keep them running smoothly by supplying <link=\"LUBRICATIONSTICK\">Gear Balm</"
-#| "link>, or by building a <link=\"OILCHANGER\">Lubrication Station</link> from the "
-#| "<b>Medicine Tab</b> {Hotkey/Plan8}."
 msgctxt "STRINGS.MISC.NOTIFICATIONS.BIONICOIL.MESSAGEBODY"
 msgid ""
 "Bionic Duplicants with insufficient <link=\"LUBRICATINGOIL\">Gear Oil</link> will slow down "
@@ -98722,8 +98675,8 @@ msgstr ""
 "irão desacelerar significativamente para evitar o desgaste de suas engrenagens.\n"
 "\n"
 "Posso mantê-los funcionando suavemente fornecendo <link=\"LUBRICATIONSTICK\">Bálsamo de "
-"Engrenagem</link>, ou construindo uma <link=\"OILCHANGER\">Estação de Lubrificação</link > "
-"na <b>Aba Medicina</b> {Hotkey/Plan8}."
+"Engrenagem</link>, ou construindo uma <link=\"OILCHANGER\">Estação de Lubrificação</link> "
+"na <b>Aba Saúde</b> {Hotkey/Plan9}."
 
 #. STRINGS.MISC.NOTIFICATIONS.BIONICOIL.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.BIONICOIL.NAME"
@@ -99771,12 +99724,6 @@ msgid "No <link=\"BED\">Cots</link> built"
 msgstr "Nenhuma <link=\"BED\">Cama Simples</link> construída"
 
 #. STRINGS.MISC.NOTIFICATIONS.NEEDSLEEP.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.NEEDSLEEP.TOOLTIP"
-#| msgid ""
-#| "My Duplicants would appreciate a place to sleep\n"
-#| "\n"
-#| "<link=\"BED\">Cots</link> can be built from the <b>Furniture Tab</b> {Hotkey/Plan9}"
 msgctxt "STRINGS.MISC.NOTIFICATIONS.NEEDSLEEP.TOOLTIP"
 msgid ""
 "My Duplicants would appreciate a place to sleep\n"
@@ -99785,8 +99732,8 @@ msgid ""
 msgstr ""
 "Meus Duplicantes apreciariam um lugar para dormir\n"
 "\n"
-"<link=\"BED\">Camas Simples</link> podem ser construídas na <b>Guia Móveis</b> {Hotkey/"
-"Plan9}"
+"<link=\"BED\">Camas Simples</link> podem ser construídas na <b>Aba Móveis</b> {Hotkey/"
+"Plan10}"
 
 #. STRINGS.MISC.NOTIFICATIONS.NEEDTOILET.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.NEEDTOILET.NAME"
@@ -99794,23 +99741,16 @@ msgid "No <link=\"OUTHOUSE\">Outhouse</link> built"
 msgstr "Nenhuma <link=\"OUTHOUSE\">Privada</link> construída"
 
 #. STRINGS.MISC.NOTIFICATIONS.NEEDTOILET.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.NEEDTOILET.TOOLTIP"
-#| msgid ""
-#| "My Duplicants have nowhere to relieve themselves\n"
-#| "\n"
-#| "<link=\"OUTHOUSE\">Outhouses</link> can be built from the <b>Plumbing Tab</b> {Hotkey/"
-#| "Plan5}"
 msgctxt "STRINGS.MISC.NOTIFICATIONS.NEEDTOILET.TOOLTIP"
 msgid ""
 "My Duplicants have nowhere to relieve themselves\n"
 "\n"
 "<link=\"OUTHOUSE\">Outhouses</link> can be built from the <b>Plumbing Tab</b> {Hotkey/Plan6}"
 msgstr ""
-"Meus Duplicantes não tem onde se aliviar\n"
+"Meus Duplicantes não têm onde se aliviar\n"
 "\n"
-"<link=\"OUTHOUSE\">Privadas</link> podem ser construídas a partir da <b>Aba Canos</"
-"b>{Hotkey/Plan5}"
+"<link=\"OUTHOUSE\">Privadas</link> podem ser construídas a partir da <b>Aba Canos</b> "
+"{Hotkey/Plan6}"
 
 #. STRINGS.MISC.NOTIFICATIONS.NEW_AUTOMATION_WARNING.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.NEW_AUTOMATION_WARNING.NAME"
@@ -99860,13 +99800,6 @@ msgid "No <link=\"DOCTORSTATION\">Sick Bay</link> built"
 msgstr "Nenhuma <link=\"DOCTORSTATION\">Enfermaria</link> construída"
 
 #. STRINGS.MISC.NOTIFICATIONS.NO_MEDICAL_COTS.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.NO_MEDICAL_COTS.TOOLTIP"
-#| msgid ""
-#| "There is nowhere for sick Duplicants receive medical care\n"
-#| "\n"
-#| "<link=\"DOCTORSTATION\">Sick Bays</link> can be built from the <b>Medicine Tab</b> "
-#| "{Hotkey/Plan8}"
 msgctxt "STRINGS.MISC.NOTIFICATIONS.NO_MEDICAL_COTS.TOOLTIP"
 msgid ""
 "There is nowhere for sick Duplicants to receive medical care\n"
@@ -99877,7 +99810,7 @@ msgstr ""
 "Não há local para Duplicantes doentes receberem cuidado médico\n"
 "\n"
 "<link=\"DOCTORSTATION\">Enfermarias</link> podem ser construídas a partir da <b>Aba Saúde</"
-"b> {Hotkey/Plan8}"
+"b> {Hotkey/Plan9}"
 
 #. STRINGS.MISC.NOTIFICATIONS.NO_OXYGEN_GENERATOR.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.NO_OXYGEN_GENERATOR.NAME"
@@ -100501,7 +100434,6 @@ msgid "Falling material fell on these Duplicants and displaced them:"
 msgstr "Materiais caíram do teto nestes Duplicantes e os deslocaram:"
 
 #. STRINGS.MISC.NOTIFICATIONS.TUTORIAL_OVERHEATING.MESSAGEBODY
-#, fuzzy
 msgctxt "STRINGS.MISC.NOTIFICATIONS.TUTORIAL_OVERHEATING.MESSAGEBODY"
 msgid ""
 "When constructing buildings, I should always take note of their <link=\"HEAT\">Overheat "
@@ -100516,18 +100448,18 @@ msgid ""
 "If I allow buildings to exceed their Overheat Temperature they will begin to take damage, "
 "and if left unattended, they will break down and be unusable until repaired."
 msgstr ""
-"Ao construir estruturas, devo sempre tomar nota da <link=\"HEAT\">Temperatura de "
-"superaquecimento</link> e planejar suas localizações de acordo. Manter baixas temperaturas "
-"ambientes e boa ventilação na colônia também ajudará a manter baixas as temperaturas do "
-"edifício.\n"
+"Ao construir estruturas, sempre devo levar em consideração a <link=\"HEAT\">Temperatura de "
+"Superaquecimento</link> delas e planejar suas localizações de acordo. Manter baixas "
+"temperaturas ambientes e boa ventilação na colônia também ajudará a manter as temperaturas "
+"das estruturas baixas.\n"
 "\n"
-"A ferramenta deslizante <b>Temperatura relativa</b> na <b>Painel de Temperatura</b> {Hotkey/"
-"Overlay3} me permite alterar e ajustar o código de cores do painel para destacar faixas de "
+"A ferramenta deslizante <b>Temperatura Relativa</b> no <b>Painel de Temperatura</b> {Hotkey/"
+"Overlay3} me permite ajustar a codificação de cores do painel para destacar faixas de "
 "temperatura específicas.\n"
 "\n"
-"Se eu permitir que os estruturas excedam a temperatura de superaquecimento, eles começarão "
-"a sofrer danos e, se não forem supervisionados, quebrarão e ficarão inutilizáveis ​​até serem "
-"reparados."
+"Se eu permitir que as estruturas ultrapassem a Temperatura de Superaquecimento, elas "
+"começarão a sofrer danos e, se ficarem sem supervisão, quebrarão e ficarão inutilizáveis "
+"até serem reparadas."
 
 #. STRINGS.MISC.NOTIFICATIONS.TUTORIAL_OVERHEATING.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.TUTORIAL_OVERHEATING.NAME"
@@ -100535,12 +100467,9 @@ msgid "Tutorial: Building Temperature"
 msgstr "Tutorial: Temperatura das Estruturas"
 
 #. STRINGS.MISC.NOTIFICATIONS.TUTORIAL_OVERHEATING.TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.MISC.NOTIFICATIONS.TUTORIAL_OVERHEATING.TOOLTIP"
-#| msgid "Notes on preventing building from breaking"
 msgctxt "STRINGS.MISC.NOTIFICATIONS.TUTORIAL_OVERHEATING.TOOLTIP"
 msgid "Notes on preventing buildings from breaking"
-msgstr "Dicas para evitar que estruturas quebrem"
+msgstr "Dicas para evitar que estruturas se quebrem"
 
 #. STRINGS.MISC.NOTIFICATIONS.UNREACHABLEITEM.NAME
 msgctxt "STRINGS.MISC.NOTIFICATIONS.UNREACHABLEITEM.NAME"
@@ -101733,20 +101662,14 @@ msgid "<link=\"BUILDABLERAW\">Raw Mineral</link>"
 msgstr "<link=\"BUILDABLERAW\">Mineral Bruto</link>"
 
 #. STRINGS.MISC.TAGS.BUILDABLERAW_DESC
-#, fuzzy
-#| msgctxt "STRINGS.MISC.TAGS.BUILDABLERAW_DESC"
-#| msgid ""
-#| "Raw minerals are the unrefined forms of organic solids. Almost all raw minerals can be "
-#| "processed in the <link=\"ROCKCRUSHER\">Rock Crusher</link>, although a handful require "
-#| "the use of the <link=\"SUPERMATERIALREFINERY\">Molecular Forge</link>."
 msgctxt "STRINGS.MISC.TAGS.BUILDABLERAW_DESC"
 msgid ""
 "Raw minerals are the unrefined forms of inorganic solids. Almost all raw minerals can be "
 "processed in the <link=\"ROCKCRUSHER\">Rock Crusher</link>, although a handful require the "
 "use of the <link=\"SUPERMATERIALREFINERY\">Molecular Forge</link>."
 msgstr ""
-"Minerais brutos são as formas não refinadas de sólidos orgânicos. Quase todos os minerais "
-"brutos podem ser processados ​​no <link=\"ROCKCRUSHER\">Triturador de Pedra</link>, embora "
+"Minerais brutos são as formas não refinadas de sólidos inorgânicos. Quase todos os minerais "
+"brutos podem ser processados ​​no <link=\"ROCKCRUSHER\">Triturador de Rochas</link>, embora "
 "alguns deles exijam o uso da <link=\"SUPERMATERIALREFINERY\">Forja Molecular</link>."
 
 #. STRINGS.MISC.TAGS.BUILDING
@@ -101796,22 +101719,16 @@ msgid "<link=\"BUILDINGWOOD\">Lumber</link>"
 msgstr "<link=\"BUILDINGWOOD\">Madeira</link>"
 
 #. STRINGS.MISC.TAGS.BUILDINGWOOD_DESC
-#, fuzzy
-#| msgctxt "STRINGS.MISC.TAGS.BUILDINGWOOD_DESC"
-#| msgid ""
-#| "Wood is a renewable building material which can also be used as a valuable source of "
-#| "fuel and electricity when refined at the <link=\"WOODGASGENERATOR\">Wood Burner</link> "
-#| "or the <link=\"ETHANOLDISTILLERY\">Ethanol Distiller</link>."
 msgctxt "STRINGS.MISC.TAGS.BUILDINGWOOD_DESC"
 msgid ""
 "Lumber is a renewable building material which can also be used as a valuable source of fuel "
 "and electricity when refined at the <link=\"WOODGASGENERATOR\">Wood Burner</link> or the "
 "<link=\"ETHANOLDISTILLERY\">Ethanol Distiller</link>."
 msgstr ""
-"A madeira é um material de construção renovável que também pode ser usado como uma valiosa "
+"A Lenha é um material de construção renovável que também pode ser usado como uma valiosa "
 "fonte de combustível e eletricidade quando refinado no "
-"<link=\"WOODGASGENERATOR\">Incinerador de Lenha</link> ou no "
-"<link=\"ETHANOLDISTILLERY\">Destilador de Etanol</link >."
+"<link=\"WOODGASGENERATOR\">Incinerador de Madeira</link> ou no "
+"<link=\"ETHANOLDISTILLERY\">Destilador de Etanol</link>."
 
 #. STRINGS.MISC.TAGS.BURNS
 msgctxt "STRINGS.MISC.TAGS.BURNS"
@@ -102194,12 +102111,9 @@ msgid "Ice"
 msgstr "Gelo"
 
 #. STRINGS.MISC.TAGS.ICEORE
-#, fuzzy
-#| msgctxt "STRINGS.ELEMENTS.ICE.NAME"
-#| msgid "<link=\"ICE\">Ice</link>"
 msgctxt "STRINGS.MISC.TAGS.ICEORE"
 msgid "<link=\"ICE\">Ice</link>"
-msgstr "<link=\"ICE\">Gelo</link>"
+msgstr "<link=\"ICE\">Gelos</link>"
 
 #. STRINGS.MISC.TAGS.ICEORE_DESC
 msgctxt "STRINGS.MISC.TAGS.ICEORE_DESC"
@@ -102394,12 +102308,9 @@ msgid "Ore"
 msgstr "Minério"
 
 #. STRINGS.MISC.TAGS.ORGANICS
-#, fuzzy
-#| msgctxt "STRINGS.ELEMENTS.CERAMIC.NAME"
-#| msgid "<link=\"CERAMIC\">Ceramic</link>"
 msgctxt "STRINGS.MISC.TAGS.ORGANICS"
 msgid "<link=\"ORGANICS\">Organic</link>"
-msgstr "<link=\"CERAMIC\">Cerâmica</link>"
+msgstr "<link=\"ORGANICS\">Orgânicos</link>"
 
 #. STRINGS.MISC.TAGS.ORGANICS_DESC
 msgctxt "STRINGS.MISC.TAGS.ORGANICS_DESC"
@@ -102617,12 +102528,9 @@ msgid "Rubber"
 msgstr "Borracha"
 
 #. STRINGS.MISC.TAGS.SAND
-#, fuzzy
-#| msgctxt "STRINGS.INPUT_BINDINGS.SANDBOX.NAME"
-#| msgid "Sandbox"
 msgctxt "STRINGS.MISC.TAGS.SAND"
 msgid "Sand"
-msgstr "Caixa de Areia"
+msgstr "<link=\"SAND\">Areia</link>"
 
 #. STRINGS.MISC.TAGS.SEED
 msgctxt "STRINGS.MISC.TAGS.SEED"
@@ -102651,9 +102559,6 @@ msgstr ""
 "chão, já que Duplicantes podem escorregar e cair quando estiverem passando por eles."
 
 #. STRINGS.MISC.TAGS.SNOW
-#, fuzzy
-#| msgctxt "STRINGS.ELEMENTS.SNOW.NAME"
-#| msgid "<link=\"SNOW\">Snow</link>"
 msgctxt "STRINGS.MISC.TAGS.SNOW"
 msgid "<link=\"SNOW\">Snow</link>"
 msgstr "<link=\"SNOW\">Neve</link>"
@@ -102684,12 +102589,9 @@ msgid "Story Trait"
 msgstr "Traço de História"
 
 #. STRINGS.MISC.TAGS.SUBLIMATING
-#, fuzzy
-#| msgctxt "STRINGS.MISC.TAGS.SUBLIMATING"
-#| msgid "<link=\"SUBLIMATES\">Sublimator</link>"
 msgctxt "STRINGS.MISC.TAGS.SUBLIMATING"
 msgid "<link=\"SUBLIMATING\">Sublimator</link>"
-msgstr "<link=\"SUBLIMATES\">Sublimadores</link>"
+msgstr "<link=\"SUBLIMATING\">Sublimadores</link>"
 
 #. STRINGS.MISC.TAGS.SUBLIMATING_DESC
 msgctxt "STRINGS.MISC.TAGS.SUBLIMATING_DESC"
@@ -102796,12 +102698,9 @@ msgid "Hide In-Game Tutorials"
 msgstr "Esconder Tutoriais do Jogo"
 
 #. STRINGS.MISC.TUTORIAL.DONT_SHOW_AGAIN_TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.CHORES.TOGGLE.STATUS"
-#| msgid "Going to change setting"
 msgctxt "STRINGS.MISC.TUTORIAL.DONT_SHOW_AGAIN_TOOLTIP"
 msgid "Modify this in game settings"
-msgstr "Indo mudar configuração"
+msgstr "Altere isso nas configurações do jogo"
 
 #. STRINGS.NAMEGEN.COLONY.ADJECTIVE.ACIDIC
 msgctxt "STRINGS.NAMEGEN.COLONY.ADJECTIVE.ACIDIC"
@@ -106211,12 +106110,6 @@ msgid "Missing Research Station"
 msgstr "Falta Estação de Pesquisa"
 
 #. STRINGS.RESEARCH.MESSAGING.MISSING_RESEARCH_STATION_TOOLTIP
-#, fuzzy
-#| msgctxt "STRINGS.RESEARCH.MESSAGING.MISSING_RESEARCH_STATION_TOOLTIP"
-#| msgid ""
-#| "The selected research focus requires a {0} to perform\n"
-#| "\n"
-#| "Open the <b>Stations Tab</b> {Hotkey/Plan10} of the Build Menu to construct one"
 msgctxt "STRINGS.RESEARCH.MESSAGING.MISSING_RESEARCH_STATION_TOOLTIP"
 msgid ""
 "The selected research focus requires a {0} to perform\n"
@@ -106225,7 +106118,7 @@ msgid ""
 msgstr ""
 "O foco da pesquisa selecionado requer uma {0} para iniciar\n"
 "\n"
-"Abra a <b>Aba Estações</b> {Hotkey/Plan10} do Menu de Construção para construir uma"
+"Abra a <b>Aba Estações</b> {Hotkey/Plan11} do Menu de Construção para construir uma"
 
 #. STRINGS.RESEARCH.MESSAGING.NO_RESEARCHER_SKILL
 msgctxt "STRINGS.RESEARCH.MESSAGING.NO_RESEARCHER_SKILL"
@@ -106795,9 +106688,6 @@ msgid "<link=\"ADVANCEDRESEARCH\">Advanced Research</link>"
 msgstr "<link=\"ADVANCEDRESEARCH\">Pesquisa Avançada</link>"
 
 #. STRINGS.RESEARCH.TECHS.ADVANCEDRESOURCEEXTRACTION.DESC
-#, fuzzy
-#| msgctxt "STRINGS.RESEARCH.TECHS.ADVANCEDRESOURCEEXTRACTION.DESC"
-#| msgid "Bring back souvieners from the stars."
 msgctxt "STRINGS.RESEARCH.TECHS.ADVANCEDRESOURCEEXTRACTION.DESC"
 msgid "Bring back souvenirs from the stars."
 msgstr "Traga lembrancinhas das estrelas."
@@ -107021,12 +106911,9 @@ msgid "<link=\"CRASHPLAN\">Crash Plan</link>"
 msgstr "<link=\"CRASHPLAN\">Plano de Colisão</link>"
 
 #. STRINGS.RESEARCH.TECHS.CRYOFUELPROPULSION.DESC
-#, fuzzy
-#| msgctxt "STRINGS.RESEARCH.TECHS.CRYOFUELPROPULSION.DESC"
-#| msgid "A semi-powerful engine to propel you further into the galaxy."
 msgctxt "STRINGS.RESEARCH.TECHS.CRYOFUELPROPULSION.DESC"
 msgid "A semi-powerful engine to propel me further into the galaxy."
-msgstr "Um motor semi-poderoso capaz de te levar ainda mais longe na galáxia."
+msgstr "Um motor semi-poderoso capaz de me levar ainda mais longe na galáxia."
 
 #. STRINGS.RESEARCH.TECHS.CRYOFUELPROPULSION.NAME
 msgctxt "STRINGS.RESEARCH.TECHS.CRYOFUELPROPULSION.NAME"
@@ -107589,12 +107476,9 @@ msgid "<link=\"MULTIPLEXING\">Multiplexing</link>"
 msgstr "<link=\"MULTIPLEXING\">Multiplexação</link>"
 
 #. STRINGS.RESEARCH.TECHS.NOTIFICATIONSYSTEMS.DESC
-#, fuzzy
-#| msgctxt "STRINGS.RESEARCH.TECHS.NOTIFICATIONSYSTEMS.DESC"
-#| msgid "Get all the news you need to know about your complex colony."
 msgctxt "STRINGS.RESEARCH.TECHS.NOTIFICATIONSYSTEMS.DESC"
 msgid "Get all the news I need to know about my complex colony."
-msgstr "Receba todas as notícias que você precisa saber sobre sua colônia."
+msgstr "Receba todas as notícias de que preciso saber sobre minha colônia."
 
 #. STRINGS.RESEARCH.TECHS.NOTIFICATIONSYSTEMS.NAME
 msgctxt "STRINGS.RESEARCH.TECHS.NOTIFICATIONSYSTEMS.NAME"
@@ -107602,12 +107486,9 @@ msgid "<link=\"NOTIFICATIONSYSTEMS\">Notification Systems</link>"
 msgstr "<link=\"NOTIFICATIONSYSTEMS\">Sistemas de Notificação</link>"
 
 #. STRINGS.RESEARCH.TECHS.NUCLEARPROPULSION.DESC
-#, fuzzy
-#| msgctxt "STRINGS.RESEARCH.TECHS.NUCLEARPROPULSION.DESC"
-#| msgid "Radical technology to get you to the stars."
 msgctxt "STRINGS.RESEARCH.TECHS.NUCLEARPROPULSION.DESC"
 msgid "Radical technology to get me to the stars."
-msgstr "Tecnologia radical capaz de te levar as estrelas."
+msgstr "Tecnologia radical capaz de me levar às estrelas."
 
 #. STRINGS.RESEARCH.TECHS.NUCLEARPROPULSION.NAME
 msgctxt "STRINGS.RESEARCH.TECHS.NUCLEARPROPULSION.NAME"
@@ -107665,12 +107546,9 @@ msgid "<link=\"PLASTICS\">Plastic Manufacturing</link>"
 msgstr "<link=\"PLASTICS\">Fabricação de Plástico</link>"
 
 #. STRINGS.RESEARCH.TECHS.PORTABLEGASSES.DESC
-#, fuzzy
-#| msgctxt "STRINGS.RESEARCH.TECHS.PORTABLEGASSES.DESC"
-#| msgid "Unlock technologies to easily move gases around your colony."
 msgctxt "STRINGS.RESEARCH.TECHS.PORTABLEGASSES.DESC"
 msgid "Unlock technologies to easily move gases around my colony."
-msgstr "Desbloqueie tecnologias para mover gases com facilidade pela sua colônia."
+msgstr "Desbloqueie tecnologias para mover gases com facilidade pela minha colônia."
 
 #. STRINGS.RESEARCH.TECHS.PORTABLEGASSES.NAME
 msgctxt "STRINGS.RESEARCH.TECHS.PORTABLEGASSES.NAME"
@@ -108961,12 +108839,9 @@ msgid "Has backwall tiles"
 msgstr "Tem parede de fundo"
 
 #. STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.CONFLICT_DESCRIPTION
-#, fuzzy
-#| msgctxt "STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.CONFLICT_DESCRIPTION"
-#| msgid "<link=\"KITCHENREFRIGERATOR\">Refrigerator</link>"
 msgctxt "STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.CONFLICT_DESCRIPTION"
 msgid "<link=\"REQUIREMENTCLASSKITCHENREFRIGERATOR\">Refrigerator</link>"
-msgstr "<link=\"KITCHENREFRIGERATOR\">Refrigerador</link>"
+msgstr "<link=\"REQUIREMENTCLASSKITCHENREFRIGERATOR\">Refrigerador</link>"
 
 #. STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.DESCRIPTION
 msgctxt "STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.DESCRIPTION"
@@ -108974,12 +108849,9 @@ msgid "Requires a single Refrigerator or Mini Fridge"
 msgstr "Requer um único Refrigerador ou Frigobar"
 
 #. STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.NAME
-#, fuzzy
-#| msgctxt "STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.NAME"
-#| msgid "<link=\"KITCHENREFRIGERATOR\">Refrigerator</link>"
 msgctxt "STRINGS.ROOMS.CRITERIA.KITCHENREFRIGERATOR.NAME"
 msgid "<link=\"REQUIREMENTCLASSKITCHENREFRIGERATOR\">Refrigerator</link>"
-msgstr "<link=\"KITCHENREFRIGERATOR\">Refrigerador</link>"
+msgstr "<link=\"REQUIREMENTCLASSKITCHENREFRIGERATOR\">Refrigerador</link>"
 
 #. STRINGS.ROOMS.CRITERIA.LIGHTDUTYGENERATORTYPE.CONFLICT_DESCRIPTION
 msgctxt "STRINGS.ROOMS.CRITERIA.LIGHTDUTYGENERATORTYPE.CONFLICT_DESCRIPTION"
@@ -109032,9 +108904,6 @@ msgid "Mechanics Station"
 msgstr "Estação de Mecânica"
 
 #. STRINGS.ROOMS.CRITERIA.MACHINESHOPTYPE.DESCRIPTION
-#, fuzzy
-#| msgctxt "STRINGS.ROOMS.CRITERIA.MACHINESHOPTYPE.DESCRIPTION"
-#| msgid "Requires requires one or more Mechanics Stations"
 msgctxt "STRINGS.ROOMS.CRITERIA.MACHINESHOPTYPE.DESCRIPTION"
 msgid "Requires one or more Mechanics Stations"
 msgstr "Requer uma ou mais Estações de Mecânica"
@@ -109317,12 +109186,9 @@ msgid "<link=\"REQUIREMENTCLASSRECBUILDING\">Recreational building</link>"
 msgstr "<link=\"REQUIREMENTCLASSRECBUILDING\">Estrutura Recreativa</link>"
 
 #. STRINGS.ROOMS.CRITERIA.RECBUILDING.DESCRIPTION
-#, fuzzy
-#| msgctxt "STRINGS.ROOMS.CRITERIA.RECBUILDING.DESCRIPTION"
-#| msgid "Requires one or more recreational buildings"
 msgctxt "STRINGS.ROOMS.CRITERIA.RECBUILDING.DESCRIPTION"
 msgid "Requires one or more Recreational buildings"
-msgstr "Requer uma ou mais estruturas recreativas"
+msgstr "Requer uma ou mais Estruturas Recreativas"
 
 #. STRINGS.ROOMS.CRITERIA.RECBUILDING.NAME
 msgctxt "STRINGS.ROOMS.CRITERIA.RECBUILDING.NAME"
@@ -109420,20 +109286,14 @@ msgid "<link=\"REQUIREMENTCLASSSUBMERGIBLE\">Submergible</link>"
 msgstr "<link=\"REQUIREMENTCLASSSUBMERGIBLE\">Submersível</link>"
 
 #. STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.CONFLICT_DESCRIPTION
-#, fuzzy
-#| msgctxt "STRINGS.ROOMS.CRITERIA.POWERBUILDING.CONFLICT_DESCRIPTION"
-#| msgid "<link=\"REQUIREMENTCLASSPOWERBUILDING\">Power building</link>"
 msgctxt "STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.CONFLICT_DESCRIPTION"
 msgid "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Support building</link>"
-msgstr "<link=\"REQUIREMENTCLASSPOWERBUILDING\">Estrutura de Energia</link>"
+msgstr "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Estrutura de Suporte</link>"
 
 #. STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.NAME
-#, fuzzy
-#| msgctxt "STRINGS.ROOMS.CRITERIA.POWERBUILDING.CONFLICT_DESCRIPTION"
-#| msgid "<link=\"REQUIREMENTCLASSPOWERBUILDING\">Power building</link>"
 msgctxt "STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.NAME"
 msgid "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Support building</link>"
-msgstr "<link=\"REQUIREMENTCLASSPOWERBUILDING\">Estrutura de Energia</link>"
+msgstr "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Estrutura de Suporte</link>"
 
 #. STRINGS.ROOMS.CRITERIA.TOILETTYPE.CONFLICT_DESCRIPTION
 msgctxt "STRINGS.ROOMS.CRITERIA.TOILETTYPE.CONFLICT_DESCRIPTION"
@@ -110292,12 +110152,9 @@ msgid "CO2, Carbon Dioxide"
 msgstr "CO2, Dióxido de Carbono"
 
 #. STRINGS.SEARCH_TERMS.COFFEE
-#, fuzzy
-#| msgctxt "STRINGS.BUILDINGS.PREFABS.PROPFACILITYTABLE.NAME"
-#| msgid "Coffee Table"
 msgctxt "STRINGS.SEARCH_TERMS.COFFEE"
 msgid "Coffee, "
-msgstr "Mesa de Centro"
+msgstr "Café, "
 
 #. STRINGS.SEARCH_TERMS.COLOUR.BLACK
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.BLACK"
@@ -110380,44 +110237,29 @@ msgid "Dinosaur, Fossil"
 msgstr "Dinossauro, Fóssil"
 
 #. STRINGS.SEARCH_TERMS.DLC.AQUATIC
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.PACU.SUBTITLE"
-#| msgid "Aquatic Critter"
 msgctxt "STRINGS.SEARCH_TERMS.DLC.AQUATIC"
 msgid "Aquatic, Water"
-msgstr "Criatura Aquática"
+msgstr "Aquático, Água"
 
 #. STRINGS.SEARCH_TERMS.DLC.FROSTY
-#, fuzzy
-#| msgctxt "STRINGS.EQUIPMENT.PREFABS.CLOTHING_BOTTOMS.FACADES.GINCH_BLUE_FROSTY.NAME"
-#| msgid "Frosty Shorties"
 msgctxt "STRINGS.SEARCH_TERMS.DLC.FROSTY"
 msgid "Frosty, Ceres"
-msgstr "Shorts Congelados"
+msgstr "Congelado, Ceres"
 
 #. STRINGS.SEARCH_TERMS.DLC.NEUTRONIUM
-#, fuzzy
-#| msgctxt "STRINGS.UI.COSMETIC1.NAME"
-#| msgid "Neutronium Cosmetics Pack"
 msgctxt "STRINGS.SEARCH_TERMS.DLC.NEUTRONIUM"
 msgid "Neutronium, Regal"
-msgstr "Pacote Cosmético Neutrônio"
+msgstr "Neutrônio, Real"
 
 #. STRINGS.SEARCH_TERMS.DLC.PREHISTORIC
-#, fuzzy
-#| msgctxt "STRINGS.UI.SPACEDESTINATIONS.PLANETS.DLC4PREHISTORICSPACEDESTINATION.NAME"
-#| msgid "Prehistoric Ore Field"
 msgctxt "STRINGS.SEARCH_TERMS.DLC.PREHISTORIC"
 msgid "Prehistoric, Demolior"
-msgstr "Campo de Minério Pré-histórico"
+msgstr "Pré-histórico, Demolior"
 
 #. STRINGS.SEARCH_TERMS.DLC.SPACED_OUT
-#, fuzzy
-#| msgctxt "STRINGS.UI.EXPANSION1.NAME"
-#| msgid "Spaced Out!"
 msgctxt "STRINGS.SEARCH_TERMS.DLC.SPACED_OUT"
 msgid "Spaced, SO!"
-msgstr "Espaço Afora!"
+msgstr "Espaço Afora!, Spaced Out!"
 
 #. STRINGS.SEARCH_TERMS.FARM
 msgctxt "STRINGS.SEARCH_TERMS.FARM"
@@ -110430,12 +110272,9 @@ msgid "Filter, Filtration"
 msgstr "Filtro, Filtração"
 
 #. STRINGS.SEARCH_TERMS.FOOD
-#, fuzzy
-#| msgctxt "STRINGS.SEARCH_TERMS.FOOD"
-#| msgid "Food, Cooking"
 msgctxt "STRINGS.SEARCH_TERMS.FOOD"
 msgid "Food, Cooking, Fruit"
-msgstr "Alimento, Cozinhar"
+msgstr "Alimento, Cozinhar, Fruta"
 
 #. STRINGS.SEARCH_TERMS.FRIDGE
 msgctxt "STRINGS.SEARCH_TERMS.FRIDGE"
@@ -110508,12 +110347,9 @@ msgid "Floral, Flower, Flowers, Botanical"
 msgstr "Floral, Flor, Flores, Botânico"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.SOLID
-#, fuzzy
-#| msgctxt "STRINGS.MISC.TAGS.SOLIDMATERIAL"
-#| msgid "Solid Material"
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.SOLID"
 msgid "Solid, Plain"
-msgstr "Material Sólido"
+msgstr "Sólido, Simples"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.STRIPES
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.STRIPES"
@@ -110591,68 +110427,44 @@ msgid "Dice"
 msgstr "Dados"
 
 #. STRINGS.SEARCH_TERMS.THEME.DUPLICANT
-#, fuzzy
-#| msgctxt "STRINGS.CODEX.DUPLICANT.SPECIES_TITLE"
-#| msgid "Duplicant Types"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.DUPLICANT"
 msgid "Duplicant, Dupe"
-msgstr "Tipos de Duplicantes"
+msgstr "Duplicante, Dupe"
 
 #. STRINGS.SEARCH_TERMS.THEME.FORMAL
-#, fuzzy
-#| msgctxt "STRINGS.SEARCH_TERMS.FARM"
-#| msgid "Farm, Farming"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.FORMAL"
 msgid "Formal, Fancy"
-msgstr "Fazenda, Agricultura"
+msgstr "Formal, Sofisticado"
 
 #. STRINGS.SEARCH_TERMS.THEME.FUTURISTIC
-#, fuzzy
-#| msgctxt "STRINGS.NAMEGEN.COLONY.ADJECTIVE.FUTURE"
-#| msgid "Future"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.FUTURISTIC"
 msgid "Futuristic"
 msgstr "Futurístico"
 
 #. STRINGS.SEARCH_TERMS.THEME.HANDS
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.TRAITS.CONSTRUCTIONUP.NAME"
-#| msgid "Handy"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HANDS"
 msgid "Hands"
-msgstr "Habilidoso"
+msgstr "Mãos"
 
 #. STRINGS.SEARCH_TERMS.THEME.HOCKEY
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.CHOREGROUPS.ROCKETRY.NAME"
-#| msgid "Rocketry"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HOCKEY"
 msgid "Hockey"
-msgstr "Foguetismo"
+msgstr "Hóquei"
 
 #. STRINGS.SEARCH_TERMS.THEME.HOLIDAY
-#, fuzzy
-#| msgctxt "STRINGS.ROBOTS.STATUSITEMS.REACTPOSITIVE.NAME"
-#| msgid "Happy Reaction"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HOLIDAY"
 msgid "Holiday, Vacation"
-msgstr "Reação Feliz"
+msgstr "Feriado, Férias"
 
 #. STRINGS.SEARCH_TERMS.THEME.LAB
-#, fuzzy
-#| msgctxt "STRINGS.RESEARCH.TYPES.DELTA.NAME"
-#| msgid "Applied Sciences Research"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.LAB"
 msgid "Science, Lab, Research"
-msgstr "Pesquisa Científica Aplicada"
+msgstr "Ciência, Laboratório, Pesquisa"
 
 #. STRINGS.SEARCH_TERMS.THEME.NAUTICAL
-#, fuzzy
-#| msgctxt "STRINGS.BLUEPRINTS.OUTFIT_NAUTICAL_SUIT.NAME"
-#| msgid "Nautical Outfit"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.NAUTICAL"
 msgid "Nautical"
-msgstr "Conjunto Náutico"
+msgstr "Náutico"
 
 #. STRINGS.SEARCH_TERMS.THEME.RETRO
 msgctxt "STRINGS.SEARCH_TERMS.THEME.RETRO"
@@ -110665,12 +110477,9 @@ msgid "Space, Planet, Cosmos, Star"
 msgstr "Espaço, Planeta, Cosmos, Estrela"
 
 #. STRINGS.SEARCH_TERMS.THEME.SPORTS
-#, fuzzy
-#| msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.ATHLETICS.NAME"
-#| msgid "Athletics"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SPORTS"
 msgid "Sports, Athletic"
-msgstr "Atletismo"
+msgstr "Esportes, Atlético"
 
 #. STRINGS.SEARCH_TERMS.THEME.SUMMER
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SUMMER"
@@ -110678,12 +110487,9 @@ msgid "Summer, Hot"
 msgstr "Verão, Quente"
 
 #. STRINGS.SEARCH_TERMS.THEME.WINTER
-#, fuzzy
-#| msgctxt "STRINGS.BUILDING.STATUSITEMS.HOTTUBWATERTOOCOLD.NAME"
-#| msgid "Water Too Cold"
 msgctxt "STRINGS.SEARCH_TERMS.THEME.WINTER"
 msgid "Winter, Cold"
-msgstr "Água Muito Fria"
+msgstr "Inverno, Frio"
 
 #. STRINGS.SEARCH_TERMS.TILE
 msgctxt "STRINGS.SEARCH_TERMS.TILE"
@@ -110691,12 +110497,9 @@ msgid "Tile"
 msgstr "Blocos"
 
 #. STRINGS.SEARCH_TERMS.TOILET
-#, fuzzy
-#| msgctxt "STRINGS.SEARCH_TERMS.TOILET"
-#| msgid "Toilet, Lavatory"
 msgctxt "STRINGS.SEARCH_TERMS.TOILET"
 msgid "Toilet, Lavatory, Plunger"
-msgstr "Banheiro, Lavatório"
+msgstr "Banheiro, Lavatório, Desentupidor"
 
 #. STRINGS.SEARCH_TERMS.TRANSPORT
 msgctxt "STRINGS.SEARCH_TERMS.TRANSPORT"
@@ -110704,12 +110507,9 @@ msgid "Transport"
 msgstr "Transporte"
 
 #. STRINGS.SEARCH_TERMS.WATER
-#, fuzzy
-#| msgctxt "STRINGS.SEARCH_TERMS.WATER"
-#| msgid "Water, H2O"
 msgctxt "STRINGS.SEARCH_TERMS.WATER"
 msgid "Water, H2O, Waves, Sea"
-msgstr "Água, H2O"
+msgstr "Água, H2O, Ondas, Mar"
 
 #. STRINGS.SEARCH_TERMS.WIRE
 msgctxt "STRINGS.SEARCH_TERMS.WIRE"
