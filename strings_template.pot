@@ -88580,12 +88580,12 @@ msgstr ""
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_LABEL
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_LABEL"
-msgid ""
+msgid "Not Installed"
 msgstr ""
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP"
-msgid "This DLC is owned but not currently installed"
+msgid "This DLC is owned but not currently installed\n\n<color=#ffff00ff><b>Click to view this DLC in the store</b></color>"
 msgstr ""
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.COSMETIC_CONTENT_ACTIVE_TOOLTIP

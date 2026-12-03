@@ -129016,13 +129016,19 @@ msgstr "<color=#ffff00ff><b>Clique para ver este DLC na loja</b></color>"
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_LABEL
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_LABEL"
-msgid ""
-msgstr ""
+msgid "Not Installed"
+msgstr "Não Instalado"
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP"
-msgid "This DLC is owned but not currently installed"
-msgstr "Este DLC está comprado, mas não está instalado atualmente"
+msgid ""
+"This DLC is owned but not currently installed\n"
+"\n"
+"<color=#ffff00ff><b>Click to view this DLC in the store</b></color>"
+msgstr ""
+"Este DLC está incluso, mas não está instalado no momento\n"
+"\n"
+"<color=#ffff00ff><b>Clique para ver este DLC na loja</b></color>"
 
 #. STRINGS.UI.FRONTEND.MAINMENU.DLC.COSMETIC_CONTENT_ACTIVE_TOOLTIP
 msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.COSMETIC_CONTENT_ACTIVE_TOOLTIP"
@@ -156912,6 +156918,10 @@ msgstr ""
 msgctxt "STRINGS.WORLDS.WATERMOONLET.NAME"
 msgid "Water Asteroid"
 msgstr "Asteroide Água"
+
+#~ msgctxt "STRINGS.UI.FRONTEND.MAINMENU.DLC.CONTENT_OWNED_NOTINSTALLED_TOOLTIP"
+#~ msgid "This DLC is owned but not currently installed"
+#~ msgstr "Este DLC está comprado, mas não está instalado atualmente"
 
 #~ msgctxt "STRINGS.BUILDING.STATUSITEMS.COLONYLACKSREQUIREDSKILLPERK.TOOLTIP"
 #~ msgid ""
